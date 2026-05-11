@@ -1,0 +1,1145 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Imperial — marketing reference (M)</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+/* =========================================================================
+   FOUNDATION (excerpt — same Imperial tokens as A and R references)
+   ========================================================================= */
+:root {
+  --bg: #FAFAFA;
+  --bg-elev-1: #FFFFFF;
+  --bg-elev-2: #FFFFFF;
+  --fg: #18181B;
+  --soft-fg: #3F3F46;
+  --muted-fg: #71717A;
+  --whisper-fg: #A1A1AA;
+  --border: #E4E4E7;
+  --border-subtle: rgba(0,0,0,0.06);
+  --border-strong: #D4D4D8;
+  --hover-bg: rgba(0,0,0,0.03);
+
+  --accent: #5E6AD2;
+  --accent-soft: rgba(94,106,210,0.12);
+  --success: #30A46C;
+  --destructive: #E5484D;
+
+  --font-sans: 'Geist', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, monospace;
+  --font-display: 'Playfair Display', Georgia, serif;
+
+  --t-fast: 120ms cubic-bezier(0.2, 0, 0.2, 1);
+  --t-mid: 200ms cubic-bezier(0.2, 0, 0.2, 1);
+
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-lg: 0 16px 40px rgba(0,0,0,0.10), 0 2px 6px rgba(0,0,0,0.04);
+
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+}
+.dark {
+  --bg: #0A0A0B;
+  --bg-elev-1: #131316;
+  --bg-elev-2: #1A1A1D;
+  --fg: #FAFAFA;
+  --soft-fg: #D4D4D8;
+  --muted-fg: #A1A1AA;
+  --whisper-fg: #71717A;
+  --border: #27272A;
+  --border-subtle: rgba(255,255,255,0.06);
+  --border-strong: #3F3F46;
+  --hover-bg: rgba(255,255,255,0.04);
+
+  --accent: #7C8AE7;
+  --accent-soft: rgba(124,138,231,0.16);
+
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.20);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.30), 0 1px 2px rgba(0,0,0,0.20);
+  --shadow-lg: 0 16px 40px rgba(0,0,0,0.40), 0 2px 6px rgba(0,0,0,0.30);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+button, a { font: inherit; color: inherit; cursor: pointer; text-decoration: none; border: 0; background: none; }
+svg { display: block; }
+html, body { width: 100%; }
+body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  letter-spacing: -0.005em;
+  background: var(--bg);
+  color: var(--fg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* =========================================================================
+   REFERENCE M — marketing shell
+   ========================================================================= */
+.m-shell {
+  width: 100%;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+/* ─── Nav ─── */
+.m-nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  height: 64px;
+  background: color-mix(in srgb, var(--bg) 80%, transparent);
+  backdrop-filter: saturate(180%) blur(12px);
+  -webkit-backdrop-filter: saturate(180%) blur(12px);
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+}
+.m-nav__container {
+  max-width: 1280px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.m-nav__brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: var(--fg);
+}
+.m-nav__mark {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  background: linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent) 60%, #6366F1));
+  box-shadow: 0 1px 2px color-mix(in srgb, var(--accent) 30%, transparent), inset 0 0 0 1px rgba(255,255,255,0.10);
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+}
+.m-nav__links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  list-style: none;
+  margin-left: 16px;
+}
+.m-nav__link {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  color: var(--muted-fg);
+  font-weight: 500;
+  transition: background var(--t-fast), color var(--t-fast);
+}
+.m-nav__link:hover { color: var(--fg); background: var(--hover-bg); }
+.m-nav__actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.m-nav__signin {
+  padding: 6px 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--muted-fg);
+}
+.m-nav__signin:hover { color: var(--fg); }
+
+/* ─── Buttons / CTAs ─── */
+.m-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 16px;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.005em;
+  transition: background var(--t-fast), filter var(--t-fast), color var(--t-fast), transform var(--t-fast);
+}
+.m-cta--primary {
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.15), inset 0 0 0 1px color-mix(in srgb, white 18%, transparent);
+}
+.m-cta--primary:hover { filter: brightness(1.08); }
+.m-cta--primary:active { filter: brightness(0.96); }
+.m-cta--ghost {
+  background: transparent;
+  color: var(--fg);
+  border: 1px solid var(--border);
+}
+.m-cta--ghost:hover { background: var(--hover-bg); border-color: var(--border-strong); }
+.m-cta--lg {
+  padding: 12px 22px;
+  font-size: 15px;
+  border-radius: 8px;
+}
+.m-cta__arrow { transition: transform var(--t-fast); }
+.m-cta:hover .m-cta__arrow { transform: translateX(2px); }
+
+/* ─── Section base ─── */
+.m-section {
+  width: 100%;
+  padding: 96px 24px;
+  position: relative;
+}
+.m-section--lg { padding-top: 128px; padding-bottom: 128px; }
+.m-section__container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+.m-section__eyebrow {
+  font-size: 13px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  margin-bottom: 16px;
+}
+.m-section__title {
+  font-size: 44px;
+  line-height: 1.1;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  color: var(--fg);
+  margin-bottom: 16px;
+  max-width: 720px;
+}
+.m-section__title--center { margin-left: auto; margin-right: auto; text-align: center; }
+.m-section__lead {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--muted-fg);
+  max-width: 640px;
+  margin-bottom: 32px;
+}
+.m-section__lead--center { margin-left: auto; margin-right: auto; text-align: center; }
+
+/* ─── Hero ─── */
+.m-section--hero {
+  padding-top: 64px;
+  padding-bottom: 120px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.m-section--hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -20%,
+      color-mix(in srgb, var(--accent) 14%, transparent) 0%,
+      transparent 60%);
+  pointer-events: none;
+}
+.m-hero__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px 4px 4px;
+  border-radius: 999px;
+  background: var(--bg-elev-1);
+  border: 1px solid var(--border-subtle);
+  font-size: 13px;
+  color: var(--muted-fg);
+  margin-bottom: 28px;
+  transition: border-color var(--t-fast);
+}
+.m-hero__pill:hover { border-color: var(--border-strong); }
+.m-hero__pill-badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  color: var(--accent);
+}
+.m-hero__title {
+  font-size: 80px;
+  line-height: 1.02;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  color: var(--fg);
+  max-width: 920px;
+  margin: 0 auto 24px;
+}
+.m-hero__title em {
+  font-style: italic;
+  font-family: var(--font-display);
+  font-weight: 500;
+  background: linear-gradient(135deg, var(--accent), #818CF8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.m-hero__lead {
+  font-size: 19px;
+  line-height: 1.55;
+  color: var(--muted-fg);
+  max-width: 620px;
+  margin: 0 auto 36px;
+}
+.m-hero__cta-group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 48px;
+}
+.m-hero__visual {
+  max-width: 1100px;
+  margin: 56px auto 0;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+  background: var(--bg-elev-1);
+  border: 1px solid var(--border);
+  aspect-ratio: 16/10;
+  overflow: hidden;
+  position: relative;
+}
+.m-hero__visual::after {
+  content: 'product mockup';
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--whisper-fg);
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
+
+/* ─── Logo strip ─── */
+.m-section--logos {
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+.m-logo-strip__label {
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted-fg);
+  margin-bottom: 24px;
+}
+.m-logo-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 56px;
+  opacity: 0.7;
+}
+.m-logo-strip__item {
+  font-family: var(--font-sans);
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--muted-fg);
+  letter-spacing: -0.01em;
+}
+
+/* ─── Feature grid (3-col) ─── */
+.m-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 56px;
+}
+.m-feature-card {
+  background: var(--bg-elev-1);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  transition: border-color var(--t-mid), box-shadow var(--t-mid);
+}
+.m-feature-card:hover {
+  border-color: var(--border);
+  box-shadow: var(--shadow-md);
+}
+.m-feature-card__icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  display: grid;
+  place-items: center;
+  margin-bottom: 20px;
+}
+.m-feature-card__title {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin-bottom: 8px;
+}
+.m-feature-card__body {
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--muted-fg);
+}
+
+/* ─── Bento ─── */
+.m-feature-bento {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-auto-rows: minmax(220px, auto);
+  gap: 16px;
+  margin-top: 56px;
+}
+.m-feature-bento__cell {
+  background: var(--bg-elev-1);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  position: relative;
+  transition: border-color var(--t-mid);
+}
+.m-feature-bento__cell:hover { border-color: var(--border); }
+.m-feature-bento__cell--wide { grid-column: span 4; }
+.m-feature-bento__cell--narrow { grid-column: span 2; }
+.m-feature-bento__cell--tall { grid-row: span 2; }
+.m-feature-bento__title {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin-bottom: 6px;
+}
+.m-feature-bento__body {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--muted-fg);
+}
+.m-feature-bento__visual {
+  position: absolute;
+  top: 28px;
+  right: 28px;
+  width: 80px;
+  height: 80px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--accent-soft), color-mix(in srgb, var(--accent) 4%, transparent));
+  border: 1px solid var(--border-subtle);
+}
+
+/* ─── Stats ─── */
+.m-section--stats {
+  background: var(--bg-elev-1);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+.m-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+}
+.m-stat {
+  text-align: center;
+}
+.m-stat__num {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  font-size: 56px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  color: var(--fg);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+.m-stat__lbl {
+  font-size: 14px;
+  color: var(--muted-fg);
+}
+
+/* ─── Testimonials ─── */
+.m-testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 56px;
+}
+.m-testimonial-card {
+  background: var(--bg-elev-1);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.m-testimonial__quote {
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--soft-fg);
+  flex: 1;
+}
+.m-testimonial__author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.m-testimonial__avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  display: grid;
+  place-items: center;
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 14px;
+}
+.m-testimonial__author-name {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--fg);
+  line-height: 1.3;
+}
+.m-testimonial__author-role {
+  font-size: 12.5px;
+  color: var(--muted-fg);
+  line-height: 1.3;
+}
+
+/* ─── Pricing ─── */
+.m-pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 56px;
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.m-pricing-card {
+  background: var(--bg-elev-1);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+}
+.m-pricing-card--featured {
+  border-color: color-mix(in srgb, var(--accent) 30%, transparent);
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--accent) 12%, transparent),
+    var(--shadow-md);
+  position: relative;
+}
+.m-pricing-card--featured::before {
+  content: 'Most popular';
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 4px 10px;
+  background: var(--accent);
+  color: #fff;
+  border-radius: 999px;
+}
+.m-pricing-card__name {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.m-pricing-card__tagline {
+  font-size: 14px;
+  color: var(--muted-fg);
+  margin-bottom: 24px;
+}
+.m-pricing-card__price {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  margin-bottom: 24px;
+}
+.m-pricing-card__num {
+  font-size: 44px;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  color: var(--fg);
+  font-variant-numeric: tabular-nums;
+}
+.m-pricing-card__period {
+  font-size: 14px;
+  color: var(--muted-fg);
+}
+.m-pricing-card__cta {
+  width: 100%;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+.m-pricing-card__features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.m-pricing-card__feature {
+  font-size: 14px;
+  color: var(--soft-fg);
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.m-pricing-card__feature svg { color: var(--success); flex-shrink: 0; margin-top: 2px; }
+
+/* ─── FAQ ─── */
+.m-faq {
+  max-width: 720px;
+  margin: 56px auto 0;
+}
+.m-faq-item {
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 20px 0;
+}
+.m-faq-item__q {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: var(--fg);
+}
+.m-faq-item__a {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--muted-fg);
+}
+
+/* ─── CTA band ─── */
+.m-section--cta-band {
+  padding-top: 96px;
+  padding-bottom: 96px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.m-section--cta-band::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 80% at 50% 50%,
+      color-mix(in srgb, var(--accent) 10%, transparent),
+      transparent 70%);
+}
+.m-cta-band__title {
+  font-size: 56px;
+  font-weight: 600;
+  letter-spacing: -0.028em;
+  line-height: 1.1;
+  margin-bottom: 16px;
+  position: relative;
+}
+.m-cta-band__lead {
+  font-size: 17px;
+  color: var(--muted-fg);
+  max-width: 520px;
+  margin: 0 auto 32px;
+  position: relative;
+}
+.m-cta-band__actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  position: relative;
+}
+
+/* ─── Footer ─── */
+.m-footer {
+  border-top: 1px solid var(--border-subtle);
+  padding: 64px 24px 32px;
+  background: var(--bg);
+}
+.m-footer__container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+.m-footer__grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr;
+  gap: 32px;
+  margin-bottom: 48px;
+}
+.m-footer__brand-block { max-width: 280px; }
+.m-footer__tagline {
+  font-size: 13px;
+  color: var(--muted-fg);
+  line-height: 1.5;
+  margin-top: 16px;
+}
+.m-footer__col-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--fg);
+  margin-bottom: 16px;
+}
+.m-footer__list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.m-footer__link {
+  font-size: 13px;
+  color: var(--muted-fg);
+  transition: color var(--t-fast);
+}
+.m-footer__link:hover { color: var(--fg); }
+.m-footer__bottom {
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12.5px;
+  color: var(--muted-fg);
+}
+
+/* ─── Theme toggle ─── */
+.theme-toggle {
+  position: fixed;
+  top: 80px;
+  right: 24px;
+  z-index: 100;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: var(--bg-elev-1);
+  border: 1px solid var(--border);
+  color: var(--muted-fg);
+  display: grid;
+  place-items: center;
+  box-shadow: var(--shadow-sm);
+}
+.theme-toggle:hover { color: var(--fg); }
+
+/* ─── Responsive ─── */
+@media (max-width: 1024px) {
+  .m-hero__title { font-size: 56px; }
+  .m-section__title { font-size: 36px; }
+  .m-feature-grid, .m-testimonial-grid, .m-pricing-grid { grid-template-columns: 1fr 1fr; }
+  .m-feature-bento { grid-template-columns: 1fr 1fr; }
+  .m-feature-bento__cell--wide, .m-feature-bento__cell--narrow { grid-column: auto; }
+  .m-stat-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+}
+@media (max-width: 640px) {
+  .m-nav__links { display: none; }
+  .m-section { padding: 64px 16px; }
+  .m-hero__title { font-size: 40px; }
+  .m-section__title { font-size: 28px; }
+  .m-feature-grid, .m-testimonial-grid, .m-pricing-grid, .m-feature-bento { grid-template-columns: 1fr; }
+  .m-stat-grid { grid-template-columns: 1fr; }
+  .m-footer__grid { grid-template-columns: 1fr 1fr; }
+  .m-cta-band__title { font-size: 36px; }
+}
+</style>
+</head>
+<body>
+
+<button class="theme-toggle" onclick="document.documentElement.classList.toggle('dark')" title="Toggle theme">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+</button>
+
+<div class="m-shell">
+
+  <!-- ─── Nav ─── -->
+  <nav class="m-nav">
+    <div class="m-nav__container">
+      <a class="m-nav__brand">
+        <span class="m-nav__mark">I</span>
+        <span>Imperial</span>
+      </a>
+      <ul class="m-nav__links">
+        <li><a class="m-nav__link" href="#features">Features</a></li>
+        <li><a class="m-nav__link" href="#pricing">Pricing</a></li>
+        <li><a class="m-nav__link" href="#docs">Docs</a></li>
+        <li><a class="m-nav__link" href="#blog">Blog</a></li>
+      </ul>
+      <div class="m-nav__actions">
+        <a class="m-nav__signin" href="#signin">Sign in</a>
+        <a class="m-cta m-cta--primary">Get started</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ─── Hero ─── -->
+    <section class="m-section m-section--hero">
+      <div class="m-section__container">
+        <a class="m-hero__pill">
+          <span class="m-hero__pill-badge">New</span>
+          <span>v0.3 — universal references</span>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
+        </a>
+        <h1 class="m-hero__title">
+          The design system for <em>restraint</em> at scale.
+        </h1>
+        <p class="m-hero__lead">
+          One foundation. Four references. Built for teams who ship many products and refuse to look like template factories.
+        </p>
+        <div class="m-hero__cta-group">
+          <a class="m-cta m-cta--primary m-cta--lg">
+            Get started
+            <svg class="m-cta__arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
+          </a>
+          <a class="m-cta m-cta--ghost m-cta--lg">Read the docs</a>
+        </div>
+        <div class="m-hero__visual"></div>
+      </div>
+    </section>
+
+    <!-- ─── Logo strip ─── -->
+    <section class="m-section m-section--logos">
+      <div class="m-section__container">
+        <p class="m-logo-strip__label">Powering the next generation of focused tools</p>
+        <div class="m-logo-strip">
+          <span class="m-logo-strip__item">Plot</span>
+          <span class="m-logo-strip__item">Reticle</span>
+          <span class="m-logo-strip__item">Stria</span>
+          <span class="m-logo-strip__item">+ your app</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Features (3-col grid) ─── -->
+    <section class="m-section" id="features">
+      <div class="m-section__container">
+        <div style="text-align: center; max-width: 720px; margin: 0 auto 56px;">
+          <div class="m-section__eyebrow">Foundation</div>
+          <h2 class="m-section__title m-section__title--center">Everything you need. Nothing you don't.</h2>
+          <p class="m-section__lead m-section__lead--center">
+            371 curated icons. 197 UI primitives. LCH-aware tokens. Built on Radix.
+          </p>
+        </div>
+        <div class="m-feature-grid">
+          <div class="m-feature-card">
+            <div class="m-feature-card__icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="9"/></svg>
+            </div>
+            <h3 class="m-feature-card__title">Token-driven theming</h3>
+            <p class="m-feature-card__body">Every visual value is a CSS custom property. Rebrand a product in minutes by swapping the accent token.</p>
+          </div>
+          <div class="m-feature-card">
+            <div class="m-feature-card__icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+            </div>
+            <h3 class="m-feature-card__title">Four references</h3>
+            <p class="m-feature-card__body">Content-app, data-app, marketing, and static templates. Pick the right starting point for any surface.</p>
+          </div>
+          <div class="m-feature-card">
+            <div class="m-feature-card__icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4M16 2v4M3 8h18M5 6h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z"/></svg>
+            </div>
+            <h3 class="m-feature-card__title">Recipes for any product</h3>
+            <p class="m-feature-card__body">Domain-agnostic patterns + product-specific applications. Compose, don't reinvent.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Feature Bento ─── -->
+    <section class="m-section">
+      <div class="m-section__container">
+        <div style="text-align: center; max-width: 720px; margin: 0 auto;">
+          <div class="m-section__eyebrow">Built on the right foundation</div>
+          <h2 class="m-section__title m-section__title--center">Radix below. Restraint above.</h2>
+        </div>
+        <div class="m-feature-bento">
+          <div class="m-feature-bento__cell m-feature-bento__cell--wide m-feature-bento__cell--tall">
+            <div class="m-feature-bento__visual"></div>
+            <h3 class="m-feature-bento__title">Accessibility, handled</h3>
+            <p class="m-feature-bento__body">Imperial wraps Radix Primitives. Focus traps, ARIA, keyboard nav, and screen reader support — already there.</p>
+          </div>
+          <div class="m-feature-bento__cell m-feature-bento__cell--narrow">
+            <h3 class="m-feature-bento__title">Satori for graphics</h3>
+            <p class="m-feature-bento__body">OG cards, posters, document covers — JSX in, PNG out.</p>
+          </div>
+          <div class="m-feature-bento__cell m-feature-bento__cell--narrow">
+            <h3 class="m-feature-bento__title">Tremor + Recharts</h3>
+            <p class="m-feature-bento__body">Analytics components and charts ready to drop into any data-app.</p>
+          </div>
+          <div class="m-feature-bento__cell m-feature-bento__cell--narrow">
+            <h3 class="m-feature-bento__title">Light + dark</h3>
+            <p class="m-feature-bento__body">Both modes work without overrides. LCH-aware mixing.</p>
+          </div>
+          <div class="m-feature-bento__cell m-feature-bento__cell--narrow">
+            <h3 class="m-feature-bento__title">No flashy effects</h3>
+            <p class="m-feature-bento__body">No particles. No scroll parallax. No bouncy springs. Just restraint.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Stats ─── -->
+    <section class="m-section m-section--stats">
+      <div class="m-section__container">
+        <div class="m-stat-grid">
+          <div class="m-stat">
+            <div class="m-stat__num">371</div>
+            <div class="m-stat__lbl">Curated icons</div>
+          </div>
+          <div class="m-stat">
+            <div class="m-stat__num">197</div>
+            <div class="m-stat__lbl">UI primitives</div>
+          </div>
+          <div class="m-stat">
+            <div class="m-stat__num">4</div>
+            <div class="m-stat__lbl">Reference patterns</div>
+          </div>
+          <div class="m-stat">
+            <div class="m-stat__num">∞</div>
+            <div class="m-stat__lbl">Apps you can build</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Testimonials ─── -->
+    <section class="m-section">
+      <div class="m-section__container">
+        <div style="text-align: center; max-width: 720px; margin: 0 auto;">
+          <div class="m-section__eyebrow">Trusted by builders</div>
+          <h2 class="m-section__title m-section__title--center">For people who care about details.</h2>
+        </div>
+        <div class="m-testimonial-grid">
+          <div class="m-testimonial-card">
+            <p class="m-testimonial__quote">"Imperial is the only design system where I trust the defaults. I don't have to override anything to make it look right."</p>
+            <div class="m-testimonial__author">
+              <div class="m-testimonial__avatar">JK</div>
+              <div>
+                <div class="m-testimonial__author-name">Jay Kim</div>
+                <div class="m-testimonial__author-role">Founder, Plot</div>
+              </div>
+            </div>
+          </div>
+          <div class="m-testimonial-card">
+            <p class="m-testimonial__quote">"Token-driven from the ground up. We rebranded the entire app by changing four CSS variables."</p>
+            <div class="m-testimonial__author">
+              <div class="m-testimonial__avatar">SP</div>
+              <div>
+                <div class="m-testimonial__author-name">Soyoung Park</div>
+                <div class="m-testimonial__author-role">Engineer, Reticle</div>
+              </div>
+            </div>
+          </div>
+          <div class="m-testimonial-card">
+            <p class="m-testimonial__quote">"Finally, a system that doesn't try to be everything. Imperial knows what it is and stays in its lane."</p>
+            <div class="m-testimonial__author">
+              <div class="m-testimonial__avatar">DL</div>
+              <div>
+                <div class="m-testimonial__author-name">Daniel Lee</div>
+                <div class="m-testimonial__author-role">Designer, Stria</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Pricing ─── -->
+    <section class="m-section" id="pricing">
+      <div class="m-section__container">
+        <div style="text-align: center; max-width: 720px; margin: 0 auto;">
+          <div class="m-section__eyebrow">Pricing</div>
+          <h2 class="m-section__title m-section__title--center">Free for the makers.</h2>
+          <p class="m-section__lead m-section__lead--center">
+            Use Imperial in personal projects forever. Pay only when you ship commercially.
+          </p>
+        </div>
+        <div class="m-pricing-grid">
+          <div class="m-pricing-card">
+            <div class="m-pricing-card__name">Personal</div>
+            <div class="m-pricing-card__tagline">For side projects and learning</div>
+            <div class="m-pricing-card__price">
+              <span class="m-pricing-card__num">$0</span>
+              <span class="m-pricing-card__period">/ forever</span>
+            </div>
+            <a class="m-cta m-cta--ghost m-pricing-card__cta">Get started</a>
+            <ul class="m-pricing-card__features">
+              <li class="m-pricing-card__feature">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>
+                All foundation assets
+              </li>
+              <li class="m-pricing-card__feature">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>
+                4 references
+              </li>
+              <li class="m-pricing-card__feature">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>
+                Community recipes
+              </li>
+            </ul>
+          </div>
+          <div class="m-pricing-card m-pricing-card--featured">
+            <div class="m-pricing-card__name">Pro</div>
+            <div class="m-pricing-card__tagline">For founders and small teams</div>
+            <div class="m-pricing-card__price">
+              <span class="m-pricing-card__num">$24</span>
+              <span class="m-pricing-card__period">/ month</span>
+            </div>
+            <a class="m-cta m-cta--primary m-pricing-card__cta">Start free trial</a>
+            <ul class="m-pricing-card__features">
+              <li class="m-pricing-card__feature">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>
+                Everything in Personal
+              </li>
+              <li class="m-pricing-card__feature">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>
+                Private recipes
+              </li>
+              <li class="m-pricing-card__feature">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>
+                Figma kit access
+              </li>
+              <li class="m-pricing-card__feature">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>
+                Email support
+              </li>
+            </ul>
+          </div>
+          <div class="m-pricing-card">
+            <div class="m-pricing-card__name">Team</div>
+            <div class="m-pricing-card__tagline">For organizations shipping at scale</div>
+            <div class="m-pricing-card__price">
+              <span class="m-pricing-card__num">$96</span>
+              <span class="m-pricing-card__period">/ month</span>
+            </div>
+            <a class="m-cta m-cta--ghost m-pricing-card__cta">Contact sales</a>
+            <ul class="m-pricing-card__features">
+              <li class="m-pricing-card__feature">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>
+                Everything in Pro
+              </li>
+              <li class="m-pricing-card__feature">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>
+                Unlimited seats
+              </li>
+              <li class="m-pricing-card__feature">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>
+                SLA, priority support
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── FAQ ─── -->
+    <section class="m-section">
+      <div class="m-section__container">
+        <div style="text-align: center; max-width: 720px; margin: 0 auto;">
+          <div class="m-section__eyebrow">FAQ</div>
+          <h2 class="m-section__title m-section__title--center">Questions, answered.</h2>
+        </div>
+        <div class="m-faq">
+          <div class="m-faq-item">
+            <div class="m-faq-item__q">Can I use Imperial alongside shadcn/ui?</div>
+            <div class="m-faq-item__a">Technically yes, practically no. They occupy the same architectural slot. Imperial replaces shadcn — it's not a complement.</div>
+          </div>
+          <div class="m-faq-item">
+            <div class="m-faq-item__q">Does Imperial work with Next.js, Astro, Remix, etc.?</div>
+            <div class="m-faq-item__a">Yes. The foundation is framework-agnostic CSS + React components. Use it anywhere React (or React-compatible) runs.</div>
+          </div>
+          <div class="m-faq-item">
+            <div class="m-faq-item__q">Why depend on Radix Primitives?</div>
+            <div class="m-faq-item__a">Accessibility is hard. Radix solves it once for everyone. We focus on visual + composition.</div>
+          </div>
+          <div class="m-faq-item">
+            <div class="m-faq-item__q">Can I customize the design tokens?</div>
+            <div class="m-faq-item__a">Yes — that's the point. Override the CSS custom properties in your product. The catalog provides the structure; you choose the values.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── CTA Band ─── -->
+    <section class="m-section m-section--cta-band">
+      <div class="m-section__container">
+        <h2 class="m-cta-band__title">Build the next thing.</h2>
+        <p class="m-cta-band__lead">
+          Start with the same foundation. Make it yours.
+        </p>
+        <div class="m-cta-band__actions">
+          <a class="m-cta m-cta--primary m-cta--lg">
+            Get started
+            <svg class="m-cta__arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
+          </a>
+          <a class="m-cta m-cta--ghost m-cta--lg">View on GitHub</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ─── Footer ─── -->
+  <footer class="m-footer">
+    <div class="m-footer__container">
+      <div class="m-footer__grid">
+        <div class="m-footer__brand-block">
+          <a class="m-nav__brand">
+            <span class="m-nav__mark">I</span>
+            <span>Imperial</span>
+          </a>
+          <p class="m-footer__tagline">A universal design system for building many products with one visual language.</p>
+        </div>
+        <div>
+          <div class="m-footer__col-title">Product</div>
+          <ul class="m-footer__list">
+            <li><a class="m-footer__link" href="#features">Features</a></li>
+            <li><a class="m-footer__link" href="#pricing">Pricing</a></li>
+            <li><a class="m-footer__link" href="#changelog">Changelog</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="m-footer__col-title">Resources</div>
+          <ul class="m-footer__list">
+            <li><a class="m-footer__link" href="#docs">Documentation</a></li>
+            <li><a class="m-footer__link" href="#recipes">Recipes</a></li>
+            <li><a class="m-footer__link" href="#github">GitHub</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="m-footer__col-title">Company</div>
+          <ul class="m-footer__list">
+            <li><a class="m-footer__link" href="#about">About</a></li>
+            <li><a class="m-footer__link" href="#blog">Blog</a></li>
+            <li><a class="m-footer__link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="m-footer__col-title">Legal</div>
+          <ul class="m-footer__list">
+            <li><a class="m-footer__link" href="#terms">Terms</a></li>
+            <li><a class="m-footer__link" href="#privacy">Privacy</a></li>
+            <li><a class="m-footer__link" href="#license">License</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="m-footer__bottom">
+        <span>© 2026 Imperial Design System</span>
+        <span style="font-family: var(--font-mono); font-size: 12px;">v0.3.0</span>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+</body>
+</html>

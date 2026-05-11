@@ -1,0 +1,38 @@
+# Node / npm
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build artifacts
+dist/
+build/
+.cache/
+*.log
+
+# Editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Claude Code local state (when using as plugin within a project)
+.claude/local/
+.claude/sessions/
+
+# Test artifacts
+coverage/
+.nyc_output/
+
+# Misc
+*.tmp
+.tmp/
+
+# Build outputs
+*.zip

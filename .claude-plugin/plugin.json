@@ -1,0 +1,41 @@
+{
+  "name": "imperial-design-system",
+  "version": "0.3.0",
+  "description": "Universal design system catalog for any app, website, landing page, or graphic. Built on Linear-style discipline with 2.5D depth. Single foundation (Imperial tokens + 371 icons + 197 primitives), four reference patterns (A content-app, R data-app, M marketing-landing, T templates for static graphics), and a pattern library that compose into any product. Active products: Plot, Reticle, Stria — extensible to any future app. Depends on Radix Primitives (behavior), Satori (static graphics), Tremor (analytics), Recharts (charts).",
+  "author": {
+    "name": "권경훈",
+    "email": "peterkwon248@gmail.com"
+  },
+  "homepage": "https://github.com/peterkwon248/imperial-design-system",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/peterkwon248/imperial-design-system.git"
+  },
+  "license": "Proprietary",
+  "keywords": [
+    "design-system",
+    "linear-style",
+    "imperial",
+    "ui-catalog",
+    "claude-code",
+    "mockup",
+    "handoff",
+    "landing-page",
+    "og-image",
+    "satori",
+    "radix"
+  ],
+  "compatibility": {
+    "claude-code": ">=2.0.0",
+    "claude-ai": "any"
+  },
+  "dependencies": {
+    "runtime": {
+      "@radix-ui/react": "behavior + accessibility primitives",
+      "satori": "static graphic generation (JSX → SVG)",
+      "@resvg/resvg-js": "SVG → PNG conversion",
+      "@tremor/react": "analytics components (KPI cards, sparklines)",
+      "recharts": "chart library"
+    }
+  }
+}

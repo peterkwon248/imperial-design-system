@@ -1,0 +1,3692 @@
+{
+  "version": "0.3.0",
+  "generated": "2026-05-11T10:58:39.566Z",
+  "total": 359,
+  "sets": [
+    "general",
+    "linear",
+    "flowbase",
+    "keystone",
+    "plot"
+  ],
+  "icons": [
+    {
+      "name": "Home",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M3 9.5 12 3l9 6.5V20a1.5 1.5 0 0 1-1.5 1.5h-4v-7h-7v7h-4A1.5 1.5 0 0 1 3 20Z\"/>",
+      "keywords": [
+        "house",
+        "main",
+        "start"
+      ]
+    },
+    {
+      "name": "Compass",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m15.5 8.5-2 5.5-5.5 2 2-5.5z\"/>",
+      "keywords": [
+        "explore",
+        "direction",
+        "navigate"
+      ]
+    },
+    {
+      "name": "MapIcon",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"m3 6 6-2 6 2 6-2v14l-6 2-6-2-6 2z\"/><path d=\"M9 4v16M15 6v16\"/>",
+      "keywords": [
+        "location",
+        "route"
+      ]
+    },
+    {
+      "name": "Layout",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M3 9h18M9 21V9\"/>",
+      "keywords": [
+        "dashboard",
+        "grid",
+        "panels"
+      ]
+    },
+    {
+      "name": "Sidebar",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M9 3v18\"/>",
+      "keywords": [
+        "panel",
+        "drawer"
+      ]
+    },
+    {
+      "name": "Menu",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M4 6h16M4 12h16M4 18h16\"/>",
+      "keywords": [
+        "hamburger",
+        "navigation"
+      ]
+    },
+    {
+      "name": "Grid",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"3\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/>",
+      "keywords": [
+        "apps",
+        "tiles"
+      ]
+    },
+    {
+      "name": "Globe",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a13.5 13.5 0 0 1 0 18M12 3a13.5 13.5 0 0 0 0 18\"/>",
+      "keywords": [
+        "world",
+        "internet",
+        "language"
+      ]
+    },
+    {
+      "name": "ExternalLink",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M14 4h6v6\"/><path d=\"M20 4 10 14\"/><path d=\"M19 13v6a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7a1.5 1.5 0 0 1 1.5-1.5h6\"/>",
+      "keywords": [
+        "open",
+        "new-tab",
+        "launch"
+      ]
+    },
+    {
+      "name": "ArrowUp",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M12 19V5M5 12l7-7 7 7\"/>",
+      "keywords": [
+        "up"
+      ]
+    },
+    {
+      "name": "ArrowDown",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M12 5v14M5 12l7 7 7-7\"/>",
+      "keywords": [
+        "down"
+      ]
+    },
+    {
+      "name": "ArrowLeft",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M19 12H5M12 5l-7 7 7 7\"/>",
+      "keywords": [
+        "back",
+        "previous"
+      ]
+    },
+    {
+      "name": "ArrowRight",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M5 12h14M12 5l7 7-7 7\"/>",
+      "keywords": [
+        "forward",
+        "next"
+      ]
+    },
+    {
+      "name": "ArrowUpRight",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M7 17 17 7M8 7h9v9\"/>",
+      "keywords": [
+        "diagonal",
+        "outgoing"
+      ]
+    },
+    {
+      "name": "ChevronUp",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"m6 15 6-6 6 6\"/>",
+      "keywords": [
+        "caret",
+        "collapse"
+      ]
+    },
+    {
+      "name": "ChevronDown",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"m6 9 6 6 6-6\"/>",
+      "keywords": [
+        "caret",
+        "expand",
+        "dropdown"
+      ]
+    },
+    {
+      "name": "ChevronLeft",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"m15 18-6-6 6-6\"/>",
+      "keywords": []
+    },
+    {
+      "name": "ChevronRight",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"m9 18 6-6-6-6\"/>",
+      "keywords": [
+        "next"
+      ]
+    },
+    {
+      "name": "ChevronsUpDown",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"m7 15 5 5 5-5M7 9l5-5 5 5\"/>",
+      "keywords": [
+        "sort",
+        "reorder"
+      ]
+    },
+    {
+      "name": "CornerDownRight",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"m15 10 5 5-5 5M4 4v7a4 4 0 0 0 4 4h12\"/>",
+      "keywords": [
+        "enter",
+        "reply"
+      ]
+    },
+    {
+      "name": "Refresh",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M21 12a9 9 0 1 1-3-6.7L21 8\"/><path d=\"M21 3v5h-5\"/>",
+      "keywords": [
+        "reload",
+        "sync",
+        "retry"
+      ]
+    },
+    {
+      "name": "RotateCw",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M21 12a9 9 0 1 1-3-6.7\"/><path d=\"M21 4v5h-5\"/>",
+      "keywords": [
+        "rotate",
+        "cw"
+      ]
+    },
+    {
+      "name": "Move",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M5 9 2 12l3 3M9 5l3-3 3 3M15 19l-3 3-3-3M19 9l3 3-3 3M2 12h20M12 2v20\"/>",
+      "keywords": [
+        "drag",
+        "reposition"
+      ]
+    },
+    {
+      "name": "Plus",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M12 5v14M5 12h14\"/>",
+      "keywords": [
+        "add",
+        "new",
+        "create"
+      ]
+    },
+    {
+      "name": "Minus",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M5 12h14\"/>",
+      "keywords": [
+        "remove",
+        "subtract"
+      ]
+    },
+    {
+      "name": "Close",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M18 6 6 18M6 6l12 12\"/>",
+      "keywords": [
+        "x",
+        "cancel",
+        "dismiss"
+      ]
+    },
+    {
+      "name": "Check",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"m4 12 5 5L20 6\"/>",
+      "keywords": [
+        "done",
+        "confirm",
+        "tick"
+      ]
+    },
+    {
+      "name": "Edit",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M12 20h9\"/><path d=\"M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4Z\"/>",
+      "keywords": [
+        "pencil",
+        "write",
+        "modify"
+      ]
+    },
+    {
+      "name": "Trash",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M3 6h18M8 6V4a1.5 1.5 0 0 1 1.5-1.5h5A1.5 1.5 0 0 1 16 4v2M5.5 6l1 13.5A1.5 1.5 0 0 0 8 21h8a1.5 1.5 0 0 0 1.5-1.5L18.5 6\"/><path d=\"M10 11v6M14 11v6\"/>",
+      "keywords": [
+        "delete",
+        "remove",
+        "bin"
+      ]
+    },
+    {
+      "name": "Copy",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"8\" y=\"8\" width=\"13\" height=\"13\" rx=\"2\"/><path d=\"M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3\"/>",
+      "keywords": [
+        "duplicate",
+        "clone"
+      ]
+    },
+    {
+      "name": "Save",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2Z\"/><path d=\"M17 21v-8H7v8M7 3v5h8\"/>",
+      "keywords": [
+        "disk",
+        "store"
+      ]
+    },
+    {
+      "name": "Share",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"6\" cy=\"12\" r=\"3\"/><circle cx=\"18\" cy=\"6\" r=\"3\"/><circle cx=\"18\" cy=\"18\" r=\"3\"/><path d=\"m8.6 10.5 6.8-3M8.6 13.5l6.8 3\"/>",
+      "keywords": [
+        "send",
+        "distribute"
+      ]
+    },
+    {
+      "name": "Download",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M12 3v13M7 11l5 5 5-5M5 21h14\"/>",
+      "keywords": [
+        "save",
+        "import"
+      ]
+    },
+    {
+      "name": "Upload",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M12 16V3M7 8l5-5 5 5M5 21h14\"/>",
+      "keywords": [
+        "send",
+        "export"
+      ]
+    },
+    {
+      "name": "Send",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M22 2 11 13\"/><path d=\"M22 2 15 22l-4-9-9-4Z\"/>",
+      "keywords": [
+        "paper-plane",
+        "submit"
+      ]
+    },
+    {
+      "name": "Bookmark",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M19 21 12 16l-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2Z\"/>",
+      "keywords": [
+        "save",
+        "favorite"
+      ]
+    },
+    {
+      "name": "Pin",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M9 3h6M12 3v8M5 13l7-2 7 2-3 3v3h-8v-3Z\"/><path d=\"M12 19v3\"/>",
+      "keywords": [
+        "thumbtack",
+        "stick"
+      ]
+    },
+    {
+      "name": "Star",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M12 3 14.5 9.5 21.5 10l-5.5 4.5L17.5 21 12 17.5 6.5 21l1.5-6.5L2.5 10l7-.5Z\"/>",
+      "keywords": [
+        "favorite",
+        "rating"
+      ]
+    },
+    {
+      "name": "Heart",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M12 21s-7-4.5-9.5-9.5C1 8 3.5 4 7 4c2 0 3.5 1 5 3 1.5-2 3-3 5-3 3.5 0 6 4 4.5 7.5C19 16.5 12 21 12 21Z\"/>",
+      "keywords": [
+        "like",
+        "love",
+        "favorite"
+      ]
+    },
+    {
+      "name": "Flag",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M5 21V4M5 4h12l-2 4 2 4H5\"/>",
+      "keywords": [
+        "report",
+        "mark",
+        "priority"
+      ]
+    },
+    {
+      "name": "CheckCircle",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m8 12 3 3 5-6\"/>",
+      "keywords": [
+        "success",
+        "done",
+        "verified"
+      ]
+    },
+    {
+      "name": "XCircle",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m15 9-6 6M9 9l6 6\"/>",
+      "keywords": [
+        "error",
+        "cancel",
+        "fail"
+      ]
+    },
+    {
+      "name": "AlertCircle",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 8v4\"/><circle cx=\"12\" cy=\"16\" r=\"0.5\" fill=\"currentColor\"/>",
+      "keywords": [
+        "warning",
+        "caution"
+      ]
+    },
+    {
+      "name": "AlertTriangle",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M10.3 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z\"/><path d=\"M12 9v4\"/><circle cx=\"12\" cy=\"17\" r=\"0.5\" fill=\"currentColor\"/>",
+      "keywords": [
+        "danger",
+        "warning"
+      ]
+    },
+    {
+      "name": "Info",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 16v-4\"/><circle cx=\"12\" cy=\"8\" r=\"0.5\" fill=\"currentColor\"/>",
+      "keywords": [
+        "info",
+        "detail"
+      ]
+    },
+    {
+      "name": "Help",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8v.5\"/><circle cx=\"12\" cy=\"17\" r=\"0.5\" fill=\"currentColor\"/>",
+      "keywords": [
+        "question",
+        "support",
+        "faq"
+      ]
+    },
+    {
+      "name": "Loader",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M12 3v3M12 18v3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M3 12h3M18 12h3M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1\"/>",
+      "keywords": [
+        "loading",
+        "spinner"
+      ]
+    },
+    {
+      "name": "Zap",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M13 2 3 14h7l-1 8L19 10h-7Z\"/>",
+      "keywords": [
+        "lightning",
+        "fast",
+        "action"
+      ]
+    },
+    {
+      "name": "Shield",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M12 3 4 6v6c0 5 3.5 8.5 8 9 4.5-.5 8-4 8-9V6Z\"/>",
+      "keywords": [
+        "security",
+        "protect"
+      ]
+    },
+    {
+      "name": "Lock",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"4\" y=\"11\" width=\"16\" height=\"10\" rx=\"2\"/><path d=\"M8 11V7a4 4 0 0 1 8 0v4\"/>",
+      "keywords": [
+        "secure",
+        "private",
+        "locked"
+      ]
+    },
+    {
+      "name": "Unlock",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"4\" y=\"11\" width=\"16\" height=\"10\" rx=\"2\"/><path d=\"M8 11V7a4 4 0 0 1 7.5-2\"/>",
+      "keywords": [
+        "open",
+        "unlocked"
+      ]
+    },
+    {
+      "name": "Mail",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"m3 7 9 6 9-6\"/>",
+      "keywords": [
+        "email",
+        "envelope",
+        "message"
+      ]
+    },
+    {
+      "name": "Inbox",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M22 12h-6l-2 3h-4l-2-3H2\"/><path d=\"M5.5 5.1 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6L18.5 5.1A2 2 0 0 0 16.7 4H7.3a2 2 0 0 0-1.8 1.1Z\"/>",
+      "keywords": [
+        "mail",
+        "tray"
+      ]
+    },
+    {
+      "name": "Message",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5A8.5 8.5 0 0 1 21 11Z\"/>",
+      "keywords": [
+        "chat",
+        "conversation"
+      ]
+    },
+    {
+      "name": "Messages",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2Z\"/><path d=\"M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1\"/>",
+      "keywords": [
+        "chat",
+        "threads"
+      ]
+    },
+    {
+      "name": "Bell",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9\"/><path d=\"M13.7 21a2 2 0 0 1-3.4 0\"/>",
+      "keywords": [
+        "notification",
+        "alert",
+        "ring"
+      ]
+    },
+    {
+      "name": "BellOff",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M13.7 21a2 2 0 0 1-3.4 0M18.6 13.4A14 14 0 0 1 18 8a6 6 0 0 0-9.3-5M6.3 6.3A6 6 0 0 0 6 8c0 7-3 9-3 9h15M3 3l18 18\"/>",
+      "keywords": [
+        "mute",
+        "silent"
+      ]
+    },
+    {
+      "name": "Phone",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 3a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2-.4c1 .3 2 .6 3 .7a2 2 0 0 1 1.7 2Z\"/>",
+      "keywords": [
+        "call",
+        "contact"
+      ]
+    },
+    {
+      "name": "Video",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"m23 7-7 5 7 5Z\"/><rect x=\"1\" y=\"5\" width=\"15\" height=\"14\" rx=\"2\"/>",
+      "keywords": [
+        "camera",
+        "record"
+      ]
+    },
+    {
+      "name": "Mic",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"9\" y=\"2\" width=\"6\" height=\"12\" rx=\"3\"/><path d=\"M19 10a7 7 0 0 1-14 0M12 19v3\"/>",
+      "keywords": [
+        "microphone",
+        "record",
+        "voice"
+      ]
+    },
+    {
+      "name": "Megaphone",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M3 11v2a2 2 0 0 0 2 2h1l3 5 2-1-2-4h2l8 4V5l-8 4H5a2 2 0 0 0-2 2Z\"/>",
+      "keywords": [
+        "announce",
+        "broadcast"
+      ]
+    },
+    {
+      "name": "FileIcon",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z\"/><path d=\"M14 2v6h6\"/>",
+      "keywords": [
+        "document",
+        "page"
+      ]
+    },
+    {
+      "name": "FileText",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z\"/><path d=\"M14 2v6h6M8 13h8M8 17h8M8 9h2\"/>",
+      "keywords": [
+        "document",
+        "note"
+      ]
+    },
+    {
+      "name": "FilePlus",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z\"/><path d=\"M14 2v6h6M12 12v6M9 15h6\"/>",
+      "keywords": [
+        "new-file",
+        "add"
+      ]
+    },
+    {
+      "name": "Folder",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2Z\"/>",
+      "keywords": [
+        "directory"
+      ]
+    },
+    {
+      "name": "FolderOpen",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M6 14 4 21h17l2-9H7Z\"/><path d=\"M2 5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2v3\"/>",
+      "keywords": [
+        "expanded"
+      ]
+    },
+    {
+      "name": "Notebook",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"4\" y=\"3\" width=\"16\" height=\"18\" rx=\"2\"/><path d=\"M8 3v18M4 8h4M4 12h4M4 16h4\"/>",
+      "keywords": [
+        "note",
+        "journal"
+      ]
+    },
+    {
+      "name": "Book",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v17H6.5a2.5 2.5 0 0 0 0 3H20\"/>",
+      "keywords": [
+        "read",
+        "library"
+      ]
+    },
+    {
+      "name": "Bookmarks",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M15 2H6a2 2 0 0 0-2 2v18l5-3 5 3V4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v15\"/>",
+      "keywords": [
+        "saved"
+      ]
+    },
+    {
+      "name": "Clipboard",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"8\" y=\"3\" width=\"8\" height=\"4\" rx=\"1\"/><path d=\"M16 5h2a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2\"/>",
+      "keywords": [
+        "paste",
+        "tasks"
+      ]
+    },
+    {
+      "name": "Archive",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"2\" y=\"3\" width=\"20\" height=\"5\" rx=\"1\"/><path d=\"M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8M10 12h4\"/>",
+      "keywords": [
+        "box",
+        "store"
+      ]
+    },
+    {
+      "name": "Paperclip",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"m21 12-9 9a5.5 5.5 0 0 1-7.8-7.8l9-9a3.7 3.7 0 0 1 5.2 5.2L9.4 18.6a1.8 1.8 0 0 1-2.6-2.6L15 7.8\"/>",
+      "keywords": [
+        "attach",
+        "clip"
+      ]
+    },
+    {
+      "name": "Layers",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M12 2 2 7l10 5 10-5Z\"/><path d=\"m2 17 10 5 10-5M2 12l10 5 10-5\"/>",
+      "keywords": [
+        "stack",
+        "levels"
+      ]
+    },
+    {
+      "name": "ImageIcon",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><circle cx=\"9\" cy=\"9\" r=\"2\"/><path d=\"m21 15-5-5L5 21\"/>",
+      "keywords": [
+        "picture",
+        "photo"
+      ]
+    },
+    {
+      "name": "Camera",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2Z\"/><circle cx=\"12\" cy=\"13\" r=\"4\"/>",
+      "keywords": [
+        "photo",
+        "capture"
+      ]
+    },
+    {
+      "name": "Play",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"m6 4 14 8-14 8z\"/>",
+      "keywords": [
+        "start",
+        "video"
+      ]
+    },
+    {
+      "name": "Pause",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"6\" y=\"4\" width=\"4\" height=\"16\" rx=\"1\"/><rect x=\"14\" y=\"4\" width=\"4\" height=\"16\" rx=\"1\"/>",
+      "keywords": [
+        "stop",
+        "wait"
+      ]
+    },
+    {
+      "name": "Stop",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"5\" y=\"5\" width=\"14\" height=\"14\" rx=\"1\"/>",
+      "keywords": [
+        "end",
+        "halt"
+      ]
+    },
+    {
+      "name": "SkipForward",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"m5 4 10 8-10 8Z\"/><path d=\"M19 5v14\"/>",
+      "keywords": [
+        "next",
+        "fast-forward"
+      ]
+    },
+    {
+      "name": "SkipBack",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M19 20 9 12l10-8Z\"/><path d=\"M5 19V5\"/>",
+      "keywords": [
+        "previous",
+        "rewind"
+      ]
+    },
+    {
+      "name": "Volume",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M11 5 6 9H2v6h4l5 4Z\"/><path d=\"M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07\"/>",
+      "keywords": [
+        "sound",
+        "audio"
+      ]
+    },
+    {
+      "name": "VolumeOff",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M11 5 6 9H2v6h4l5 4Z\"/><path d=\"m23 9-6 6M17 9l6 6\"/>",
+      "keywords": [
+        "mute",
+        "silent"
+      ]
+    },
+    {
+      "name": "Music",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M9 18V5l12-2v13\"/><circle cx=\"6\" cy=\"18\" r=\"3\"/><circle cx=\"18\" cy=\"16\" r=\"3\"/>",
+      "keywords": [
+        "audio",
+        "song"
+      ]
+    },
+    {
+      "name": "Headphones",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M3 18v-6a9 9 0 0 1 18 0v6\"/><path d=\"M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3ZM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3Z\"/>",
+      "keywords": [
+        "audio",
+        "listen"
+      ]
+    },
+    {
+      "name": "Clock",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/>",
+      "keywords": [
+        "time",
+        "watch"
+      ]
+    },
+    {
+      "name": "Calendar",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"17\" rx=\"2\"/><path d=\"M16 2v4M8 2v4M3 10h18\"/>",
+      "keywords": [
+        "date",
+        "schedule"
+      ]
+    },
+    {
+      "name": "CalendarDays",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"17\" rx=\"2\"/><path d=\"M16 2v4M8 2v4M3 10h18\"/><path d=\"M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01\"/>",
+      "keywords": [
+        "agenda",
+        "events"
+      ]
+    },
+    {
+      "name": "Hourglass",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M6 2h12M6 22h12M6 2v4a6 6 0 0 0 6 6 6 6 0 0 0 6-6V2M6 22v-4a6 6 0 0 1 6-6 6 6 0 0 1 6 6v4\"/>",
+      "keywords": [
+        "timer",
+        "wait"
+      ]
+    },
+    {
+      "name": "Timer",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"12\" cy=\"13\" r=\"8\"/><path d=\"M12 9v4l2 2M9 2h6M12 13\"/>",
+      "keywords": [
+        "stopwatch",
+        "countdown"
+      ]
+    },
+    {
+      "name": "HistoryIcon",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M3 12a9 9 0 1 0 3-6.7L3 8\"/><path d=\"M3 3v5h5M12 8v4l3 2\"/>",
+      "keywords": [
+        "recent",
+        "past"
+      ]
+    },
+    {
+      "name": "User",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"12\" cy=\"8\" r=\"4\"/><path d=\"M4 21a8 8 0 0 1 16 0\"/>",
+      "keywords": [
+        "person",
+        "profile",
+        "account"
+      ]
+    },
+    {
+      "name": "UserPlus",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"9\" cy=\"8\" r=\"4\"/><path d=\"M3 21a6 6 0 0 1 12 0M19 8v6M16 11h6\"/>",
+      "keywords": [
+        "add-friend",
+        "invite"
+      ]
+    },
+    {
+      "name": "Users",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"9\" cy=\"8\" r=\"4\"/><path d=\"M2 21a7 7 0 0 1 14 0\"/><path d=\"M16 4a4 4 0 0 1 0 8M22 21a7 7 0 0 0-6-7\"/>",
+      "keywords": [
+        "team",
+        "group"
+      ]
+    },
+    {
+      "name": "UserCircle",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/><path d=\"M6.2 18.5a6 6 0 0 1 11.6 0\"/>",
+      "keywords": [
+        "avatar",
+        "profile"
+      ]
+    },
+    {
+      "name": "At",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8\"/>",
+      "keywords": [
+        "mention",
+        "email"
+      ]
+    },
+    {
+      "name": "BarChart",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M3 21h18M7 17V9M12 17V5M17 17v-6\"/>",
+      "keywords": [
+        "stats",
+        "graph"
+      ]
+    },
+    {
+      "name": "LineChart",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M3 3v18h18\"/><path d=\"m7 14 4-4 4 4 5-7\"/>",
+      "keywords": [
+        "trend",
+        "analytics"
+      ]
+    },
+    {
+      "name": "PieChart",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M12 3a9 9 0 1 0 9 9h-9Z\"/><path d=\"M12 3a9 9 0 0 1 9 9\"/>",
+      "keywords": [
+        "chart",
+        "share"
+      ]
+    },
+    {
+      "name": "TrendingUp",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"m23 6-9.5 9.5-5-5L1 18\"/><path d=\"M16 6h7v7\"/>",
+      "keywords": [
+        "growth",
+        "up",
+        "increase"
+      ]
+    },
+    {
+      "name": "TrendingDown",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"m23 18-9.5-9.5-5 5L1 6\"/><path d=\"M16 18h7v-7\"/>",
+      "keywords": [
+        "decline",
+        "down",
+        "decrease"
+      ]
+    },
+    {
+      "name": "Activity",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M22 12h-4l-3 9L9 3l-3 9H2\"/>",
+      "keywords": [
+        "pulse",
+        "heartbeat"
+      ]
+    },
+    {
+      "name": "Database",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<ellipse cx=\"12\" cy=\"5\" rx=\"8\" ry=\"3\"/><path d=\"M4 5v14a8 3 0 0 0 16 0V5M4 12a8 3 0 0 0 16 0\"/>",
+      "keywords": [
+        "data",
+        "storage"
+      ]
+    },
+    {
+      "name": "Server",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"2\" y=\"3\" width=\"20\" height=\"8\" rx=\"2\"/><rect x=\"2\" y=\"13\" width=\"20\" height=\"8\" rx=\"2\"/><circle cx=\"6\" cy=\"7\" r=\"0.5\" fill=\"currentColor\"/><circle cx=\"6\" cy=\"17\" r=\"0.5\" fill=\"currentColor\"/>",
+      "keywords": [
+        "host",
+        "cloud"
+      ]
+    },
+    {
+      "name": "Settings",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M19.4 15a1.65 1.65 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.65 1.65 0 0 0-1.8-.3 1.65 1.65 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.65 1.65 0 0 0-1-1.5 1.65 1.65 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.65 1.65 0 0 0 .3-1.8 1.65 1.65 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.65 1.65 0 0 0 1.5-1 1.65 1.65 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.65 1.65 0 0 0 1.8.3H9a1.65 1.65 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.65 1.65 0 0 0 1 1.5 1.65 1.65 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.65 1.65 0 0 0-.3 1.8V9a1.65 1.65 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.65 1.65 0 0 0-1.5 1Z\"/>",
+      "keywords": [
+        "gear",
+        "preferences",
+        "config"
+      ]
+    },
+    {
+      "name": "Sliders",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6\"/>",
+      "keywords": [
+        "controls",
+        "adjust"
+      ]
+    },
+    {
+      "name": "Toggle",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"2\" y=\"7\" width=\"20\" height=\"10\" rx=\"5\"/><circle cx=\"8\" cy=\"12\" r=\"3\"/>",
+      "keywords": [
+        "switch",
+        "on-off"
+      ]
+    },
+    {
+      "name": "Tool",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M14.7 6.3a4 4 0 0 1 5.4 5.4l-9.7 9.7-5.4 1 1-5.4Z\"/>",
+      "keywords": [
+        "wrench",
+        "fix"
+      ]
+    },
+    {
+      "name": "Wrench",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M14.7 6.3a4 4 0 0 0-5.7 5.7l-7 7a2 2 0 1 0 2.8 2.8l7-7a4 4 0 0 0 5.7-5.7l-3.5 3.5-2.5-.5-.5-2.5Z\"/>",
+      "keywords": [
+        "fix",
+        "tool",
+        "repair"
+      ]
+    },
+    {
+      "name": "Cog",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"3\"/><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4\"/>",
+      "keywords": [
+        "gear",
+        "settings"
+      ]
+    },
+    {
+      "name": "Search",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m21 21-4.3-4.3\"/>",
+      "keywords": [
+        "find",
+        "magnifier"
+      ]
+    },
+    {
+      "name": "Filter",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M22 3H2l8 9.5V20l4 1V12.5Z\"/>",
+      "keywords": [
+        "sift",
+        "funnel"
+      ]
+    },
+    {
+      "name": "SortAsc",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M11 5h10M11 9h7M11 13h4M3 17l3 3 3-3M6 4v16\"/>",
+      "keywords": [
+        "sort",
+        "ascending"
+      ]
+    },
+    {
+      "name": "SortDesc",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M11 13h10M11 17h7M11 9h4M3 7l3-3 3 3M6 4v16\"/>",
+      "keywords": [
+        "sort",
+        "descending"
+      ]
+    },
+    {
+      "name": "Hash",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M4 9h16M4 15h16M10 3 8 21M16 3l-2 18\"/>",
+      "keywords": [
+        "tag",
+        "number",
+        "channel"
+      ]
+    },
+    {
+      "name": "Tag",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M2 12V2h10l10 10-10 10Z\"/><circle cx=\"7.5\" cy=\"7.5\" r=\"1.5\"/>",
+      "keywords": [
+        "label",
+        "category"
+      ]
+    },
+    {
+      "name": "Bold",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M6 4h7a4 4 0 0 1 0 8H6Z\"/><path d=\"M6 12h8a4 4 0 0 1 0 8H6Z\"/>",
+      "keywords": [
+        "text",
+        "format"
+      ]
+    },
+    {
+      "name": "Italic",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M19 4h-8M14 20H6M15 4 9 20\"/>",
+      "keywords": [
+        "text",
+        "format"
+      ]
+    },
+    {
+      "name": "Underline",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M6 4v8a6 6 0 0 0 12 0V4M4 21h16\"/>",
+      "keywords": [
+        "text",
+        "format"
+      ]
+    },
+    {
+      "name": "Strikethrough",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M16 4H9a3 3 0 0 0-2 5M14 12a4 4 0 0 1 0 8H6M3 12h18\"/>",
+      "keywords": [
+        "text",
+        "cross-out"
+      ]
+    },
+    {
+      "name": "Heading",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M6 4v16M18 4v16M6 12h12\"/>",
+      "keywords": [
+        "title",
+        "h1"
+      ]
+    },
+    {
+      "name": "Quote",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M3 21c4 0 6-2 6-7V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h2c0 4-2 5-3 5M14 21c4 0 6-2 6-7V6a2 2 0 0 0-2-2h-3a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h2c0 4-2 5-3 5\"/>",
+      "keywords": [
+        "blockquote",
+        "citation"
+      ]
+    },
+    {
+      "name": "Code",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"m16 18 6-6-6-6M8 6l-6 6 6 6\"/>",
+      "keywords": [
+        "dev",
+        "brackets"
+      ]
+    },
+    {
+      "name": "Terminal",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"m4 17 6-6-6-6M12 19h8\"/>",
+      "keywords": [
+        "console",
+        "cli"
+      ]
+    },
+    {
+      "name": "ListUl",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M8 6h13M8 12h13M8 18h13\"/><circle cx=\"3.5\" cy=\"6\" r=\"0.5\" fill=\"currentColor\"/><circle cx=\"3.5\" cy=\"12\" r=\"0.5\" fill=\"currentColor\"/><circle cx=\"3.5\" cy=\"18\" r=\"0.5\" fill=\"currentColor\"/>",
+      "keywords": [
+        "bullets",
+        "list"
+      ]
+    },
+    {
+      "name": "ListOl",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M10 6h11M10 12h11M10 18h11M4 4h1v4M4 11h2L4 14h2M4 16.5a1.5 1.5 0 0 1 3 0c0 .8-1 1-3 2.5h3\"/>",
+      "keywords": [
+        "numbered",
+        "list"
+      ]
+    },
+    {
+      "name": "ListCheck",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M11 6h10M11 12h10M11 18h10m-17-12 1 1 2-2m-3 6 1 1 2-2m-3 6 1 1 2-2\"/>",
+      "keywords": [
+        "todo",
+        "checklist"
+      ]
+    },
+    {
+      "name": "Indent",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M3 8h13M3 12h13M3 16h13M3 20h13M3 4h18M21 12l-4-3v6Z\"/>",
+      "keywords": [
+        "tab",
+        "format"
+      ]
+    },
+    {
+      "name": "AlignLeft",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M3 6h18M3 12h12M3 18h15\"/>",
+      "keywords": [
+        "text",
+        "format"
+      ]
+    },
+    {
+      "name": "AlignCenter",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M3 6h18M6 12h12M4 18h16\"/>",
+      "keywords": [
+        "text",
+        "format"
+      ]
+    },
+    {
+      "name": "Type",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M4 7V4h16v3M9 20h6M12 4v16\"/>",
+      "keywords": [
+        "text",
+        "font"
+      ]
+    },
+    {
+      "name": "Link",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 1 0-7-7l-1.7 1.7\"/><path d=\"M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 1 0 7 7l1.7-1.7\"/>",
+      "keywords": [
+        "url",
+        "attach"
+      ]
+    },
+    {
+      "name": "Unlink",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"m18 9 3-3a3.5 3.5 0 0 0-5-5l-3 3M6 15l-3 3a3.5 3.5 0 0 0 5 5l3-3M3 3l18 18M9 8l3 3M12 13l3 3\"/>",
+      "keywords": [
+        "disconnect"
+      ]
+    },
+    {
+      "name": "Phone2",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"6\" y=\"2\" width=\"12\" height=\"20\" rx=\"3\"/><path d=\"M11 18h2\"/>",
+      "keywords": [
+        "mobile",
+        "device"
+      ]
+    },
+    {
+      "name": "Tablet",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"2\"/><path d=\"M11 18h2\"/>",
+      "keywords": [
+        "device",
+        "ipad"
+      ]
+    },
+    {
+      "name": "Laptop",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"4\" y=\"4\" width=\"16\" height=\"11\" rx=\"2\"/><path d=\"M2 19h20\"/>",
+      "keywords": [
+        "computer",
+        "macbook"
+      ]
+    },
+    {
+      "name": "Monitor",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"2\" y=\"3\" width=\"20\" height=\"14\" rx=\"2\"/><path d=\"M8 21h8M12 17v4\"/>",
+      "keywords": [
+        "screen",
+        "display"
+      ]
+    },
+    {
+      "name": "Cloud",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M17 19a4 4 0 0 0 0-8 6 6 0 0 0-11.7 1.5A4 4 0 0 0 6 19Z\"/>",
+      "keywords": [
+        "sync",
+        "upload"
+      ]
+    },
+    {
+      "name": "CloudUp",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M17 19a4 4 0 0 0 0-8 6 6 0 0 0-11.7 1.5A4 4 0 0 0 6 19h2\"/><path d=\"M12 21v-9M9 15l3-3 3 3\"/>",
+      "keywords": [
+        "upload",
+        "sync"
+      ]
+    },
+    {
+      "name": "CloudDown",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M17 19a4 4 0 0 0 0-8 6 6 0 0 0-11.7 1.5A4 4 0 0 0 6 19h2\"/><path d=\"M12 12v9M9 18l3 3 3-3\"/>",
+      "keywords": [
+        "download",
+        "sync"
+      ]
+    },
+    {
+      "name": "Wifi",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M2 8a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0M8.5 15.5a6 6 0 0 1 7 0\"/><circle cx=\"12\" cy=\"19\" r=\"0.5\" fill=\"currentColor\"/>",
+      "keywords": [
+        "network",
+        "internet"
+      ]
+    },
+    {
+      "name": "Bluetooth",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"m6 7 12 10-6 5V2l6 5L6 17\"/>",
+      "keywords": [
+        "wireless",
+        "connect"
+      ]
+    },
+    {
+      "name": "Battery",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"2\" y=\"7\" width=\"18\" height=\"10\" rx=\"2\"/><path d=\"M22 11v2M6 10v4M9 10v4\"/>",
+      "keywords": [
+        "power",
+        "charge"
+      ]
+    },
+    {
+      "name": "Power",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M18.4 6.6a9 9 0 1 1-12.8 0M12 2v10\"/>",
+      "keywords": [
+        "on-off",
+        "shutdown"
+      ]
+    },
+    {
+      "name": "DollarSign",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M12 2v20M17 6H10a3 3 0 0 0 0 6h4a3 3 0 0 1 0 6H6\"/>",
+      "keywords": [
+        "money",
+        "price",
+        "cost"
+      ]
+    },
+    {
+      "name": "CreditCard",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"2\"/><path d=\"M2 10h20M6 15h2\"/>",
+      "keywords": [
+        "payment",
+        "card"
+      ]
+    },
+    {
+      "name": "Wallet",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M21 12V8a2 2 0 0 0-2-2H5a2 2 0 0 1 0-4h13v4\"/><path d=\"M21 12v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6\"/><circle cx=\"17\" cy=\"13\" r=\"1.5\"/>",
+      "keywords": [
+        "money",
+        "balance"
+      ]
+    },
+    {
+      "name": "Coin",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M14 9.5a2.5 2.5 0 0 0-2.5-1.5h-1A2 2 0 0 0 10 12h2.5a2 2 0 0 1-.5 4h-1A2.5 2.5 0 0 1 9 14.5M12 6v2M12 16v2\"/>",
+      "keywords": [
+        "currency",
+        "money"
+      ]
+    },
+    {
+      "name": "PiggyBank",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M19 5h-1.4A8 8 0 0 0 4 8c0 1.5.5 3 1.4 4.2L4 14v3h2l1.5-1.5A8 8 0 0 0 14 17a8 8 0 0 0 7-3.5L23 14v-3l-2-1c-.4-1.7-1-3.4-2-5Z\"/><circle cx=\"16\" cy=\"10\" r=\"0.5\" fill=\"currentColor\"/>",
+      "keywords": [
+        "save",
+        "savings"
+      ]
+    },
+    {
+      "name": "Receipt",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M5 21V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-3-2-3 2-3-2-3 2-2-2Z\"/><path d=\"M9 8h6M9 12h6M9 16h4\"/>",
+      "keywords": [
+        "bill",
+        "invoice"
+      ]
+    },
+    {
+      "name": "Briefcase",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"2\" y=\"7\" width=\"20\" height=\"14\" rx=\"2\"/><path d=\"M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16\"/>",
+      "keywords": [
+        "work",
+        "business"
+      ]
+    },
+    {
+      "name": "Building",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"1\"/><path d=\"M9 22v-4h6v4M8 6h.01M16 6h.01M8 10h.01M16 10h.01M8 14h.01M16 14h.01\"/>",
+      "keywords": [
+        "office",
+        "company"
+      ]
+    },
+    {
+      "name": "Target",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"1.5\"/>",
+      "keywords": [
+        "goal",
+        "aim",
+        "focus"
+      ]
+    },
+    {
+      "name": "Award",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"12\" cy=\"9\" r=\"6\"/><path d=\"m8.2 13.5-2 7L12 17l5.8 3.5-2-7\"/>",
+      "keywords": [
+        "medal",
+        "achievement"
+      ]
+    },
+    {
+      "name": "Workflow",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"3\" y=\"3\" width=\"7\" height=\"6\" rx=\"1\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"6\" rx=\"1\"/><rect x=\"9\" y=\"15\" width=\"7\" height=\"6\" rx=\"1\"/><path d=\"M6 9v3h6.5M17.5 9v3H12.5\"/>",
+      "keywords": [
+        "flow",
+        "process"
+      ]
+    },
+    {
+      "name": "Branch",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"6\" cy=\"3\" r=\"2\"/><circle cx=\"6\" cy=\"21\" r=\"2\"/><circle cx=\"18\" cy=\"9\" r=\"2\"/><path d=\"M6 5v14M18 11v3a3 3 0 0 1-3 3H6\"/>",
+      "keywords": [
+        "fork",
+        "git"
+      ]
+    },
+    {
+      "name": "Network",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"12\" cy=\"3\" r=\"2\"/><circle cx=\"5\" cy=\"21\" r=\"2\"/><circle cx=\"19\" cy=\"21\" r=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><path d=\"M12 5v5M11 13l-5 6M13 13l5 6\"/>",
+      "keywords": [
+        "graph",
+        "tree"
+      ]
+    },
+    {
+      "name": "Sitemap",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"9\" y=\"2\" width=\"6\" height=\"6\" rx=\"1\"/><rect x=\"2\" y=\"16\" width=\"6\" height=\"6\" rx=\"1\"/><rect x=\"16\" y=\"16\" width=\"6\" height=\"6\" rx=\"1\"/><path d=\"M12 8v4M5 16v-4h14v4\"/>",
+      "keywords": [
+        "hierarchy",
+        "structure"
+      ]
+    },
+    {
+      "name": "Sparkles",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"m12 3 1.7 4.7L18 9.5l-4.3 1.8L12 16l-1.7-4.7L6 9.5l4.3-1.8Z\"/><path d=\"M19 14v3M19 20v3M21 17h-3M16 17h-3\"/>",
+      "keywords": [
+        "ai",
+        "magic",
+        "new"
+      ]
+    },
+    {
+      "name": "Beaker",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M9 3v8L3 21h18l-6-10V3M9 3h6\"/>",
+      "keywords": [
+        "lab",
+        "experiment"
+      ]
+    },
+    {
+      "name": "Lightbulb",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M9 21h6\"/><path d=\"M10 17h4\"/><path d=\"M12 3a6 6 0 0 0-4 10.5c1 1 2 2 2 3.5h4c0-1.5 1-2.5 2-3.5A6 6 0 0 0 12 3Z\"/>",
+      "keywords": [
+        "idea",
+        "insight",
+        "tip"
+      ]
+    },
+    {
+      "name": "Eye",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7Z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>",
+      "keywords": [
+        "view",
+        "show",
+        "watch"
+      ]
+    },
+    {
+      "name": "EyeOff",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M3 3l18 18M10.6 10.6a3 3 0 0 0 4 4M9 5.5A11 11 0 0 1 22 12s-1 1.7-3 3.5M6 7C3.5 8.7 2 12 2 12s4 7 10 7c1.5 0 3-.4 4.3-1\"/>",
+      "keywords": [
+        "hide",
+        "invisible"
+      ]
+    },
+    {
+      "name": "Zap2",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M12 3v6M12 21v-3M5.6 5.6 8 8M16 16l2.5 2.5M3 12h3M18 12h3M5.6 18.4 8 16M16 8l2.5-2.5\"/>",
+      "keywords": [
+        "sparkle",
+        "shine"
+      ]
+    },
+    {
+      "name": "Gift",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<rect x=\"3\" y=\"8\" width=\"18\" height=\"13\" rx=\"2\"/><path d=\"M3 12h18M12 8v13\"/><path d=\"M16 8a3 3 0 0 0 0-6c-2 0-4 6-4 6s2-6-4-6a3 3 0 0 0 0 6\"/>",
+      "keywords": [
+        "present",
+        "reward"
+      ]
+    },
+    {
+      "name": "Coffee",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M17 8h1a4 4 0 0 1 0 8h-1\"/><path d=\"M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z\"/><path d=\"M6 2v3M10 2v3M14 2v3\"/>",
+      "keywords": [
+        "break",
+        "cafe"
+      ]
+    },
+    {
+      "name": "Sun",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4\"/>",
+      "keywords": [
+        "light",
+        "day",
+        "theme"
+      ]
+    },
+    {
+      "name": "Moon",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z\"/>",
+      "keywords": [
+        "dark",
+        "night",
+        "theme"
+      ]
+    },
+    {
+      "name": "Anchor",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<circle cx=\"12\" cy=\"5\" r=\"2.5\"/><path d=\"M12 22V7.5M5 12a7 7 0 0 0 14 0M2 12h3M19 12h3\"/>",
+      "keywords": [
+        "pin",
+        "fix"
+      ]
+    },
+    {
+      "name": "Box",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M21 16V8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z\"/><path d=\"m3.3 7 8.7 5 8.7-5M12 22V12\"/>",
+      "keywords": [
+        "package",
+        "cube"
+      ]
+    },
+    {
+      "name": "Gauge",
+      "set": "general",
+      "helper": "mk",
+      "paths": "<path d=\"M12 14 18 8\"/><circle cx=\"12\" cy=\"14\" r=\"0.5\" fill=\"currentColor\"/><path d=\"M3 14a9 9 0 1 1 18 0\"/>",
+      "keywords": [
+        "speed",
+        "meter"
+      ]
+    },
+    {
+      "name": "StatusBacklog",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"8\" stroke-dasharray=\"2 3\"/>",
+      "keywords": [
+        "backlog",
+        "queue"
+      ]
+    },
+    {
+      "name": "StatusTodo",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"8\"/>",
+      "keywords": [
+        "todo",
+        "unstarted",
+        "planned"
+      ]
+    },
+    {
+      "name": "StatusInProgress",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M12 4 A 8 8 0 0 1 20 12 L 12 12 Z\" fill=\"currentColor\" stroke=\"none\"/>",
+      "keywords": [
+        "progress",
+        "working",
+        "active"
+      ]
+    },
+    {
+      "name": "StatusInReview",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M12 4 A 8 8 0 0 1 12 20 L 12 12 Z\" fill=\"currentColor\" stroke=\"none\"/>",
+      "keywords": [
+        "review",
+        "peer"
+      ]
+    },
+    {
+      "name": "StatusDone",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"m9 12 2.2 2.2L15.5 10\"/>",
+      "keywords": [
+        "done",
+        "completed",
+        "finished"
+      ]
+    },
+    {
+      "name": "StatusCanceled",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"m9.5 9.5 5 5M14.5 9.5l-5 5\"/>",
+      "keywords": [
+        "canceled",
+        "cancelled",
+        "stopped"
+      ]
+    },
+    {
+      "name": "StatusDuplicate",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M9 12h6M12 9l3 3-3 3\"/>",
+      "keywords": [
+        "duplicate",
+        "copy"
+      ]
+    },
+    {
+      "name": "StatusTypeTriage",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M12 16h.01M12 8v5\"/>",
+      "keywords": [
+        "triage",
+        "attention",
+        "review"
+      ]
+    },
+    {
+      "name": "PriorityNone",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<path d=\"M5 12h2M11 12h2M17 12h2\"/>",
+      "keywords": [
+        "nopriority",
+        "none",
+        "unset"
+      ]
+    },
+    {
+      "name": "RelationBlocks",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M7.5 7.5 16.5 16.5\"/>",
+      "keywords": [
+        "blocks",
+        "blocking"
+      ]
+    },
+    {
+      "name": "RelationBlockedBy",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M16.5 7.5 7.5 16.5\"/>",
+      "keywords": [
+        "blockedby",
+        "dependency"
+      ]
+    },
+    {
+      "name": "RelationDuplicate",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<rect x=\"3\" y=\"7\" width=\"10\" height=\"14\" rx=\"2\"/><path d=\"M7 7V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-2\"/>",
+      "keywords": [
+        "duplicate",
+        "copy",
+        "clone"
+      ]
+    },
+    {
+      "name": "RelationDuplicateOf",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<rect x=\"3\" y=\"7\" width=\"10\" height=\"14\" rx=\"2\"/><path d=\"M7 7V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-2\"/><path d=\"m6 14 1.8 1.8L11 12.5\"/>",
+      "keywords": [
+        "duplicateof",
+        "original"
+      ]
+    },
+    {
+      "name": "RelationRelated",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<path d=\"M10 14a4 4 0 0 1 0-5.7l3-3a4 4 0 1 1 5.7 5.7l-1.5 1.5\"/><path d=\"M14 10a4 4 0 0 1 0 5.7l-3 3a4 4 0 1 1-5.7-5.7l1.5-1.5\"/>",
+      "keywords": [
+        "related",
+        "linked"
+      ]
+    },
+    {
+      "name": "RelationSubIssue",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<path d=\"M5 4v8a3 3 0 0 0 3 3h11\"/><path d=\"m16 12 3 3-3 3\"/>",
+      "keywords": [
+        "subissue",
+        "child",
+        "branch"
+      ]
+    },
+    {
+      "name": "RelationParentIssue",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<path d=\"M19 20v-8a3 3 0 0 0-3-3H5\"/><path d=\"m8 12-3-3 3-3\"/>",
+      "keywords": [
+        "parent",
+        "epic"
+      ]
+    },
+    {
+      "name": "DateCreated",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 9h17M8 3v4M16 3v4\"/><path d=\"M12 12v4M10 14h4\"/>",
+      "keywords": [
+        "created",
+        "new",
+        "added"
+      ]
+    },
+    {
+      "name": "DateUpdated",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 9h17M8 3v4M16 3v4\"/><path d=\"M9 14a3 3 0 1 0 1-2.2\"/><path d=\"M9 11.5v2.5h2.5\"/>",
+      "keywords": [
+        "updated",
+        "modified",
+        "edited"
+      ]
+    },
+    {
+      "name": "DateStarted",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 9h17M8 3v4M16 3v4\"/><path d=\"m11 12 3 2.5L11 17z\" fill=\"currentColor\"/>",
+      "keywords": [
+        "started",
+        "begun"
+      ]
+    },
+    {
+      "name": "DateCompleted",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 9h17M8 3v4M16 3v4\"/><path d=\"m9.5 14 2 2 3.5-4\"/>",
+      "keywords": [
+        "completed",
+        "finished",
+        "done"
+      ]
+    },
+    {
+      "name": "DateTriaged",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 9h17M8 3v4M16 3v4\"/><circle cx=\"12\" cy=\"14.5\" r=\"2.5\"/><path d=\"M12 13v1.5l1 1\"/>",
+      "keywords": [
+        "triaged",
+        "reviewed"
+      ]
+    },
+    {
+      "name": "TimeInStatus",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<circle cx=\"12\" cy=\"13\" r=\"7\"/><path d=\"M12 9.5V13l2 1.5M9 3h6\"/>",
+      "keywords": [
+        "timeinstatus",
+        "duration",
+        "elapsed"
+      ]
+    },
+    {
+      "name": "ViewList",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<path d=\"M3 6h18M3 12h18M3 18h18\"/><circle cx=\"3.5\" cy=\"6\" r=\"0.5\" fill=\"currentColor\"/><circle cx=\"3.5\" cy=\"12\" r=\"0.5\" fill=\"currentColor\"/><circle cx=\"3.5\" cy=\"18\" r=\"0.5\" fill=\"currentColor\"/>",
+      "keywords": [
+        "list",
+        "listview"
+      ]
+    },
+    {
+      "name": "ViewBoard",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<rect x=\"3\" y=\"4\" width=\"6\" height=\"16\" rx=\"1.5\"/><rect x=\"11\" y=\"4\" width=\"6\" height=\"11\" rx=\"1.5\"/><rect x=\"19\" y=\"4\" width=\"2\" height=\"6\" rx=\"1\"/>",
+      "keywords": [
+        "board",
+        "kanban",
+        "columns"
+      ]
+    },
+    {
+      "name": "ViewTimeline",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<path d=\"M3 6h12M3 12h18M3 18h8\"/><circle cx=\"15\" cy=\"6\" r=\"2\" fill=\"currentColor\"/><circle cx=\"21\" cy=\"12\" r=\"2\"/><circle cx=\"11\" cy=\"18\" r=\"2\"/>",
+      "keywords": [
+        "timeline",
+        "gantt",
+        "chrono"
+      ]
+    },
+    {
+      "name": "ViewCalendar",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 10h17M8 3v4M16 3v4\"/><rect x=\"7\" y=\"13\" width=\"2\" height=\"2\" fill=\"currentColor\"/><rect x=\"11\" y=\"13\" width=\"2\" height=\"2\" fill=\"currentColor\"/><rect x=\"15\" y=\"13\" width=\"2\" height=\"2\" fill=\"currentColor\"/>",
+      "keywords": [
+        "calendar",
+        "month",
+        "schedule"
+      ]
+    },
+    {
+      "name": "ViewRoadmap",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<path d=\"M3 7h6l2 3h4l2-3h4M3 17h6l2-3h4l2 3h4\"/><circle cx=\"3\" cy=\"7\" r=\"1\" fill=\"currentColor\"/><circle cx=\"21\" cy=\"7\" r=\"1\" fill=\"currentColor\"/>",
+      "keywords": [
+        "roadmap",
+        "plan",
+        "journey"
+      ]
+    },
+    {
+      "name": "ViewGantt",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<rect x=\"3\" y=\"5\" width=\"9\" height=\"3\" rx=\"1\" fill=\"currentColor\"/><rect x=\"7\" y=\"10.5\" width=\"11\" height=\"3\" rx=\"1\" fill=\"currentColor\" opacity=\"0.5\"/><rect x=\"12\" y=\"16\" width=\"9\" height=\"3\" rx=\"1\" fill=\"currentColor\" opacity=\"0.7\"/>",
+      "keywords": [
+        "gantt",
+        "schedule",
+        "tasks"
+      ]
+    },
+    {
+      "name": "CalDay",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 10h17M8 3v4M16 3v4\"/><rect x=\"10\" y=\"13\" width=\"4\" height=\"4\" rx=\"0.5\" fill=\"currentColor\"/>",
+      "keywords": [
+        "day",
+        "today"
+      ]
+    },
+    {
+      "name": "CalWeek",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 10h17M8 3v4M16 3v4\"/><rect x=\"6\" y=\"13\" width=\"12\" height=\"4\" rx=\"0.5\" fill=\"currentColor\"/>",
+      "keywords": [
+        "week",
+        "weekly"
+      ]
+    },
+    {
+      "name": "CalYear",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 10h17M8 3v4M16 3v4\"/><path d=\"M9 16.5h6M10.5 14.5l3 4M13.5 14.5l-3 4\"/>",
+      "keywords": [
+        "year",
+        "annual"
+      ]
+    },
+    {
+      "name": "CalReminder",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 10h17M8 3v4M16 3v4\"/><path d=\"M12 12v3M12 17.5h.01\"/>",
+      "keywords": [
+        "reminder",
+        "alert"
+      ]
+    },
+    {
+      "name": "CalRecurring",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 10h17M8 3v4M16 3v4\"/><path d=\"M9 15.5a3 3 0 0 0 5.5 1.5M15 14a3 3 0 0 0-5.5-1.5\"/><path d=\"M14 12.5h1.5V14M10 16.5H8.5V15\"/>",
+      "keywords": [
+        "recurring",
+        "repeat",
+        "cycle"
+      ]
+    },
+    {
+      "name": "Sprint",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<path d=\"M5 19c0-3.5 1.5-7 7-7s7 3.5 7 7\"/><path d=\"M12 12V8M9 5l3 3 3-3\"/>",
+      "keywords": [
+        "sprint",
+        "run",
+        "push"
+      ]
+    },
+    {
+      "name": "Cycle",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<path d=\"M21 12a9 9 0 1 1-3-6.7\"/><path d=\"M21 4v5h-5\"/>",
+      "keywords": [
+        "cycle",
+        "iteration",
+        "sprint"
+      ]
+    },
+    {
+      "name": "Project",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<rect x=\"3\" y=\"6\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2\"/><path d=\"M3 12h18\"/>",
+      "keywords": [
+        "project",
+        "portfolio"
+      ]
+    },
+    {
+      "name": "ProjectProperties",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<rect x=\"3\" y=\"6\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2\"/><path d=\"M7 12h4M7 16h6\"/>",
+      "keywords": [
+        "properties",
+        "fields",
+        "metadata"
+      ]
+    },
+    {
+      "name": "Label",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<path d=\"M3 7v6.5c0 .8.3 1.5.9 2.1l5.5 5.5c1.2 1.2 3 1.2 4.2 0l5.9-5.9c1.2-1.2 1.2-3 0-4.2L13.6 5C13 4.4 12.3 4 11.5 4H5a2 2 0 0 0-2 2v1z\"/><circle cx=\"7.5\" cy=\"7.5\" r=\"1.2\" fill=\"currentColor\"/>",
+      "keywords": [
+        "label",
+        "tag"
+      ]
+    },
+    {
+      "name": "LabelGroup",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<path d=\"M5 9v4c0 .5.2 1 .6 1.4l5 5c.8.8 2 .8 2.8 0l4-4c.8-.8.8-2 0-2.8L12.4 7.6C12 7.2 11.5 7 11 7H7a2 2 0 0 0-2 2z\"/><path d=\"M9 5v0M11 3l8 8c.8.8.8 2 0 2.8l-1 1\"/><circle cx=\"8.5\" cy=\"10.5\" r=\"1\" fill=\"currentColor\"/>",
+      "keywords": [
+        "labelgroup",
+        "tags"
+      ]
+    },
+    {
+      "name": "SuggestedLabel",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<path d=\"M3 7v6.5c0 .8.3 1.5.9 2.1l5.5 5.5c1.2 1.2 3 1.2 4.2 0l5.9-5.9c1.2-1.2 1.2-3 0-4.2L13.6 5C13 4.4 12.3 4 11.5 4H5a2 2 0 0 0-2 2v1z\"/><circle cx=\"7.5\" cy=\"7.5\" r=\"1.2\" fill=\"currentColor\"/><path d=\"M16 5.5 17 4l1 1.5 1.5 1L18 7.5l-1 1.5-1-1.5L14.5 6.5z\" fill=\"currentColor\" stroke=\"none\"/>",
+      "keywords": [
+        "suggested",
+        "ai",
+        "recommend"
+      ]
+    },
+    {
+      "name": "AdvancedFilter",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<path d=\"M4 5h16M7 12h10M10 19h4\"/><circle cx=\"9\" cy=\"5\" r=\"1.5\" fill=\"currentColor\"/><circle cx=\"15\" cy=\"12\" r=\"1.5\" fill=\"currentColor\"/><circle cx=\"12\" cy=\"19\" r=\"1.5\" fill=\"currentColor\"/>",
+      "keywords": [
+        "advancedfilter",
+        "sliders"
+      ]
+    },
+    {
+      "name": "AIFilter",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<path d=\"M4 6h16l-6 8v5l-4 1v-6z\"/><path d=\"m18 4 .8 1.5L20.5 6.3 18.8 7.2 18 9l-.8-1.8L15.5 6.3 17.2 5.5z\" fill=\"currentColor\" stroke=\"none\"/>",
+      "keywords": [
+        "aifilter",
+        "smart",
+        "ai"
+      ]
+    },
+    {
+      "name": "Agent",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<circle cx=\"12\" cy=\"9\" r=\"3.5\"/><path d=\"M5 20a7 7 0 0 1 14 0\"/><path d=\"m19 5 .5 1L20.5 6.5 19.5 7 19 8l-.5-1L17.5 6.5 18.5 6z\" fill=\"currentColor\" stroke=\"none\"/>",
+      "keywords": [
+        "agent",
+        "ai",
+        "assistant"
+      ]
+    },
+    {
+      "name": "Subscriber",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<path d=\"M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9\"/><path d=\"M10 21a2 2 0 0 0 4 0\"/>",
+      "keywords": [
+        "subscriber",
+        "follow",
+        "notify"
+      ]
+    },
+    {
+      "name": "ExternalSource",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>",
+      "keywords": [
+        "external",
+        "source",
+        "web"
+      ]
+    },
+    {
+      "name": "Content",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M9 8h6M8 12h8M8 16h6\"/>",
+      "keywords": [
+        "content",
+        "document"
+      ]
+    },
+    {
+      "name": "TemplateIcon",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\" stroke-dasharray=\"3 2\"/><path d=\"M8 9h8M8 13h6M8 17h4\"/>",
+      "keywords": [
+        "template",
+        "scaffold"
+      ]
+    },
+    {
+      "name": "Snooze",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<path d=\"M21 15.5A9 9 0 1 1 8.5 3\"/><path d=\"M14 4h6l-6 6h6\"/>",
+      "keywords": [
+        "snooze",
+        "later",
+        "postpone"
+      ]
+    },
+    {
+      "name": "Linked",
+      "set": "linear",
+      "helper": "lk",
+      "paths": "<path d=\"M14 14H4a3 3 0 0 1 0-6h4M10 10h10a3 3 0 0 1 0 6h-4\"/>",
+      "keywords": [
+        "linked",
+        "link",
+        "attach"
+      ]
+    },
+    {
+      "name": "StatusBacklogFilled",
+      "set": "linear",
+      "helper": "lkFill",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"8\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"2 3\"/><circle cx=\"12\" cy=\"12\" r=\"3\" fill=\"currentColor\"/>",
+      "keywords": []
+    },
+    {
+      "name": "StatusTodoFilled",
+      "set": "linear",
+      "helper": "lkFill",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"12\" cy=\"12\" r=\"3\" fill=\"currentColor\"/>",
+      "keywords": []
+    },
+    {
+      "name": "StatusInProgressFilled",
+      "set": "linear",
+      "helper": "lkFill",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M12 4 A 8 8 0 0 1 20 12 L 12 12 Z\" fill=\"currentColor\"/>",
+      "keywords": []
+    },
+    {
+      "name": "StatusInReviewFilled",
+      "set": "linear",
+      "helper": "lkFill",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M12 4 A 8 8 0 0 1 12 20 L 12 12 Z\" fill=\"currentColor\"/>",
+      "keywords": []
+    },
+    {
+      "name": "StatusDoneFilled",
+      "set": "linear",
+      "helper": "lkFill",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"8\" fill=\"currentColor\"/><path d=\"m9 12 2.2 2.2L15.5 10\" stroke=\"white\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/>",
+      "keywords": []
+    },
+    {
+      "name": "StatusCanceledFilled",
+      "set": "linear",
+      "helper": "lkFill",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"8\" fill=\"currentColor\"/><path d=\"m9.5 9.5 5 5M14.5 9.5l-5 5\" stroke=\"white\" stroke-width=\"1.75\" stroke-linecap=\"round\" fill=\"none\"/>",
+      "keywords": []
+    },
+    {
+      "name": "StatusDuplicateFilled",
+      "set": "linear",
+      "helper": "lkFill",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"8\" fill=\"currentColor\"/><path d=\"M9 12h6M12 9l3 3-3 3\" stroke=\"white\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/>",
+      "keywords": []
+    },
+    {
+      "name": "PriorityUrgent",
+      "set": "linear",
+      "helper": "lkFill",
+      "paths": "<rect x=\"3.5\" y=\"3.5\" width=\"17\" height=\"17\" rx=\"3\" fill=\"currentColor\"/><path d=\"M12 7v6M12 16.5h.01\" stroke=\"white\" stroke-width=\"1.75\" stroke-linecap=\"round\" fill=\"none\"/>",
+      "keywords": [
+        "urgent",
+        "critical",
+        "p0"
+      ]
+    },
+    {
+      "name": "PriorityHigh",
+      "set": "linear",
+      "helper": "lkFill",
+      "paths": "<rect x=\"3\" y=\"13\" width=\"4\" height=\"6\" rx=\"1\" fill=\"currentColor\"/><rect x=\"10\" y=\"9\" width=\"4\" height=\"10\" rx=\"1\" fill=\"currentColor\"/><rect x=\"17\" y=\"5\" width=\"4\" height=\"14\" rx=\"1\" fill=\"currentColor\"/>",
+      "keywords": [
+        "high",
+        "p1"
+      ]
+    },
+    {
+      "name": "PriorityMedium",
+      "set": "linear",
+      "helper": "lkFill",
+      "paths": "<rect x=\"3\" y=\"13\" width=\"4\" height=\"6\" rx=\"1\" fill=\"currentColor\"/><rect x=\"10\" y=\"9\" width=\"4\" height=\"10\" rx=\"1\" fill=\"currentColor\"/><rect x=\"17\" y=\"5\" width=\"4\" height=\"14\" rx=\"1\" fill=\"currentColor\" opacity=\"0.25\"/>",
+      "keywords": [
+        "medium",
+        "p2"
+      ]
+    },
+    {
+      "name": "PriorityLow",
+      "set": "linear",
+      "helper": "lkFill",
+      "paths": "<rect x=\"3\" y=\"13\" width=\"4\" height=\"6\" rx=\"1\" fill=\"currentColor\"/><rect x=\"10\" y=\"9\" width=\"4\" height=\"10\" rx=\"1\" fill=\"currentColor\" opacity=\"0.25\"/><rect x=\"17\" y=\"5\" width=\"4\" height=\"14\" rx=\"1\" fill=\"currentColor\" opacity=\"0.25\"/>",
+      "keywords": [
+        "low",
+        "p3"
+      ]
+    },
+    {
+      "name": "DateDue",
+      "set": "linear",
+      "helper": "lkFill",
+      "paths": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M3.5 9h17M8 3v4M16 3v4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"17\" cy=\"15\" r=\"2\" fill=\"currentColor\"/>",
+      "keywords": [
+        "due",
+        "deadline",
+        "duedate"
+      ]
+    },
+    {
+      "name": "Milestone",
+      "set": "linear",
+      "helper": "lkFill",
+      "paths": "<path d=\"M12 3v18\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M12 5h7l-2 3 2 3h-7\" fill=\"currentColor\" stroke=\"none\"/>",
+      "keywords": [
+        "milestone",
+        "flag",
+        "marker"
+      ]
+    },
+    {
+      "name": "Initiative",
+      "set": "linear",
+      "helper": "lkFill",
+      "paths": "<path d=\"M12 3 4 7v6c0 4 3.5 7 8 8 4.5-1 8-4 8-8V7l-8-4z\" fill=\"currentColor\" opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"m9 12 2 2 4-4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/>",
+      "keywords": [
+        "initiative",
+        "goal",
+        "strategic"
+      ]
+    },
+    {
+      "name": "AutoClosed",
+      "set": "linear",
+      "helper": "lkFill",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"8\" stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"m9.5 9.5 5 5M14.5 9.5l-5 5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"m18 4 .5 1L19.5 5.5 18.5 6 18 7l-.5-1L16.5 5.5 17.5 5z\" stroke=\"none\"/>",
+      "keywords": [
+        "autoclosed",
+        "auto",
+        "closed"
+      ]
+    },
+    {
+      "name": "FbTable",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"1.5\"/><path d=\"M3 9h18M3 14h18M9 5v14M15 5v14\"/>",
+      "keywords": [
+        "table",
+        "grid"
+      ]
+    },
+    {
+      "name": "FbTableNew",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<path d=\"M3 5h18v9\"/><path d=\"M3 5v14h11\"/><path d=\"M3 9h18M9 5v14\"/><path d=\"M18 17h6M21 14v6\"/>",
+      "keywords": [
+        "table",
+        "new",
+        "create"
+      ]
+    },
+    {
+      "name": "FbSchema",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<rect x=\"3\" y=\"3\" width=\"8\" height=\"6\" rx=\"1\"/><rect x=\"13\" y=\"3\" width=\"8\" height=\"6\" rx=\"1\"/><rect x=\"3\" y=\"15\" width=\"8\" height=\"6\" rx=\"1\"/><rect x=\"13\" y=\"15\" width=\"8\" height=\"6\" rx=\"1\"/><path d=\"M11 6h2M11 18h2M7 9v6M17 9v6\"/>",
+      "keywords": [
+        "schema",
+        "diagram",
+        "erd"
+      ]
+    },
+    {
+      "name": "FbColumn",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<rect x=\"9\" y=\"3\" width=\"6\" height=\"18\" rx=\"1\"/><path d=\"M9 9h6M9 15h6\"/><path d=\"M3 5v14M21 5v14\" stroke-opacity=\".4\"/>",
+      "keywords": [
+        "column",
+        "field"
+      ]
+    },
+    {
+      "name": "FbRow",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<rect x=\"3\" y=\"9\" width=\"18\" height=\"6\" rx=\"1\"/><path d=\"M9 9v6M15 9v6\"/><path d=\"M5 3h14M5 21h14\" stroke-opacity=\".4\"/>",
+      "keywords": [
+        "row",
+        "record"
+      ]
+    },
+    {
+      "name": "FbCell",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<rect x=\"9\" y=\"9\" width=\"6\" height=\"6\" rx=\"1\" fill=\"currentColor\" fill-opacity=\".15\"/><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"1\"/><path d=\"M3 9h18M3 15h18M9 5v14M15 5v14\" stroke-opacity=\".4\"/>",
+      "keywords": [
+        "cell",
+        "value"
+      ]
+    },
+    {
+      "name": "FbPrimaryKey",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<circle cx=\"8\" cy=\"12\" r=\"3\"/><path d=\"M11 12h7M16 12v3M19 12v2\"/><circle cx=\"8\" cy=\"12\" r=\"1\" fill=\"currentColor\"/>",
+      "keywords": [
+        "primary",
+        "key",
+        "pk"
+      ]
+    },
+    {
+      "name": "FbForeignKey",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<circle cx=\"8\" cy=\"12\" r=\"3\"/><circle cx=\"16\" cy=\"12\" r=\"3\"/><path d=\"M11 12h2\"/>",
+      "keywords": [
+        "foreign",
+        "key",
+        "fk",
+        "relation"
+      ]
+    },
+    {
+      "name": "FbIndex",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"1.5\"/><path d=\"M3 10h18\"/><path d=\"M6 13v3M6 13l-1 1M6 13l1 1\"/><path d=\"M11 13h7M11 16h5\"/>",
+      "keywords": [
+        "index",
+        "btree"
+      ]
+    },
+    {
+      "name": "FbUnique",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M9 9.5a3 3 0 0 1 6 0c0 1.5-1.5 2.5-3 2.5v2\"/><circle cx=\"12\" cy=\"17\" r=\".8\" fill=\"currentColor\"/>",
+      "keywords": [
+        "unique",
+        "constraint"
+      ]
+    },
+    {
+      "name": "FbQuery",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<circle cx=\"11\" cy=\"11\" r=\"6\"/><path d=\"m16 16 5 5\"/><path d=\"M9 11h4M11 9v4\"/>",
+      "keywords": [
+        "query",
+        "search"
+      ]
+    },
+    {
+      "name": "FbSql",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<ellipse cx=\"12\" cy=\"6\" rx=\"8\" ry=\"2.5\"/><path d=\"M4 6v12c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5V6\"/><path d=\"M4 12c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5\"/>",
+      "keywords": [
+        "sql",
+        "query"
+      ]
+    },
+    {
+      "name": "FbView",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<ellipse cx=\"12\" cy=\"6\" rx=\"8\" ry=\"2.5\"/><path d=\"M4 6v12c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5V6\"/><circle cx=\"12\" cy=\"14\" r=\"2.5\"/><circle cx=\"12\" cy=\"14\" r=\".8\" fill=\"currentColor\"/>",
+      "keywords": [
+        "view",
+        "lens"
+      ]
+    },
+    {
+      "name": "FbMaterializedView",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<ellipse cx=\"12\" cy=\"6\" rx=\"8\" ry=\"2.5\"/><path d=\"M4 6v12c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5V6\"/><path d=\"M8 13h8M8 16h6\" stroke-width=\"1.5\"/><circle cx=\"18\" cy=\"18\" r=\"1.5\" fill=\"currentColor\"/>",
+      "keywords": [
+        "materialized",
+        "view",
+        "cached"
+      ]
+    },
+    {
+      "name": "FbRealtime",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"2.5\" fill=\"currentColor\"/><path d=\"M8.5 8.5a5 5 0 0 0 0 7M15.5 8.5a5 5 0 0 1 0 7\"/><path d=\"M5.5 5.5a9 9 0 0 0 0 13M18.5 5.5a9 9 0 0 1 0 13\"/>",
+      "keywords": [
+        "realtime",
+        "live",
+        "stream"
+      ]
+    },
+    {
+      "name": "FbSync",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<path d=\"M5 9a7 7 0 0 1 12-3\"/><path d=\"M19 15a7 7 0 0 1-12 3\"/><path d=\"M14 6h3V3M10 18H7v3\"/>",
+      "keywords": [
+        "sync",
+        "refresh"
+      ]
+    },
+    {
+      "name": "FbReplicate",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<ellipse cx=\"7\" cy=\"7\" rx=\"4\" ry=\"1.5\"/><path d=\"M3 7v8c0 .8 1.8 1.5 4 1.5s4-.7 4-1.5V7\"/><ellipse cx=\"17\" cy=\"17\" rx=\"4\" ry=\"1.5\"/><path d=\"M13 17v-8c0-.8 1.8-1.5 4-1.5s4 .7 4 1.5v8\"/><path d=\"m9 11 6 2\" stroke-dasharray=\"2 2\"/>",
+      "keywords": [
+        "replicate",
+        "copy"
+      ]
+    },
+    {
+      "name": "FbStream",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<path d=\"M3 7c5 0 5 4 10 4s5-4 8-4\"/><path d=\"M3 12c5 0 5 4 10 4s5-4 8-4\"/><path d=\"M3 17c5 0 5 4 10 4\"/>",
+      "keywords": [
+        "stream",
+        "flow"
+      ]
+    },
+    {
+      "name": "FbWebhook",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<circle cx=\"6\" cy=\"17\" r=\"2.5\"/><circle cx=\"18\" cy=\"17\" r=\"2.5\"/><circle cx=\"12\" cy=\"6\" r=\"2.5\"/><path d=\"m11 8-3 6M13 8l3 6M9 17h6\"/>",
+      "keywords": [
+        "webhook",
+        "trigger"
+      ]
+    },
+    {
+      "name": "FbEdgeFunction",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 3a9 9 0 0 0 0 18M3 12h18M7 5a9 9 0 0 1 0 14\"/><path d=\"m9 11 2 2 4-4\" stroke=\"currentColor\" stroke-width=\"2\"/>",
+      "keywords": [
+        "edge",
+        "function",
+        "serverless"
+      ]
+    },
+    {
+      "name": "FbFunction",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<path d=\"M14 4c-3 0-3 4-3 8s0 8-3 8\"/><path d=\"M8 12h8\"/>",
+      "keywords": [
+        "function",
+        "fn"
+      ]
+    },
+    {
+      "name": "FbTrigger",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<path d=\"M13 3 5 14h6l-2 7 8-11h-6z\" fill=\"currentColor\" fill-opacity=\".15\"/><path d=\"M13 3 5 14h6l-2 7 8-11h-6z\"/>",
+      "keywords": [
+        "trigger",
+        "event"
+      ]
+    },
+    {
+      "name": "FbAuthUser",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<circle cx=\"12\" cy=\"9\" r=\"3.5\"/><path d=\"M5 20c1-4 4-6 7-6s6 2 7 6\"/><path d=\"m17 4 1.5 1.5L21 3\"/>",
+      "keywords": [
+        "auth",
+        "user",
+        "verified"
+      ]
+    },
+    {
+      "name": "FbRole",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<path d=\"M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z\"/><path d=\"M9 12h6M12 9v6\"/>",
+      "keywords": [
+        "role",
+        "permission"
+      ]
+    },
+    {
+      "name": "FbPolicy",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<path d=\"M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z\"/><path d=\"m9 12 2 2 4-4\"/>",
+      "keywords": [
+        "policy",
+        "rule"
+      ]
+    },
+    {
+      "name": "FbRls",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"1.5\"/><path d=\"M3 10h18M3 14h18\"/><rect x=\"14\" y=\"11\" width=\"6\" height=\"6\" rx=\"1\"/><path d=\"M16 11V9.5a1.5 1.5 0 0 1 3 0V11\"/>",
+      "keywords": [
+        "rls",
+        "row-level",
+        "security"
+      ]
+    },
+    {
+      "name": "FbJwt",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<path d=\"M5 12h14\"/><path d=\"M9 7v10M15 7v10M5 8v8M19 8v8\"/><circle cx=\"5\" cy=\"12\" r=\"1\" fill=\"currentColor\"/><circle cx=\"19\" cy=\"12\" r=\"1\" fill=\"currentColor\"/>",
+      "keywords": [
+        "jwt",
+        "token"
+      ]
+    },
+    {
+      "name": "FbBucket",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<path d=\"m4 7 1.5 13a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1L20 7\"/><path d=\"M3 7h18\"/><path d=\"M9 4h6l1 3H8z\"/>",
+      "keywords": [
+        "bucket",
+        "storage"
+      ]
+    },
+    {
+      "name": "FbStorage",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<ellipse cx=\"12\" cy=\"6\" rx=\"8\" ry=\"2.5\"/><path d=\"M4 6v5c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5V6\"/><path d=\"M4 11v5c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5v-5\"/><path d=\"M4 16v2c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5v-2\"/>",
+      "keywords": [
+        "storage",
+        "disk"
+      ]
+    },
+    {
+      "name": "FbBackup",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<ellipse cx=\"12\" cy=\"6\" rx=\"8\" ry=\"2.5\"/><path d=\"M4 6v12c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5V6\"/><path d=\"m9 14 3 3 3-3M12 11v6\"/>",
+      "keywords": [
+        "backup",
+        "save"
+      ]
+    },
+    {
+      "name": "FbRestore",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<ellipse cx=\"12\" cy=\"6\" rx=\"8\" ry=\"2.5\"/><path d=\"M4 6v12c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5V6\"/><path d=\"m9 14 3-3 3 3M12 17v-6\"/>",
+      "keywords": [
+        "restore",
+        "recover"
+      ]
+    },
+    {
+      "name": "FbSnapshot",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<ellipse cx=\"12\" cy=\"6\" rx=\"8\" ry=\"2.5\"/><path d=\"M4 6v12c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5V6\"/><circle cx=\"12\" cy=\"14\" r=\"3\"/><path d=\"M9 12h6\"/>",
+      "keywords": [
+        "snapshot",
+        "point-in-time"
+      ]
+    },
+    {
+      "name": "FbMigration",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<ellipse cx=\"6\" cy=\"7\" rx=\"3.5\" ry=\"1.5\"/><path d=\"M2.5 7v8c0 .8 1.5 1.5 3.5 1.5s3.5-.7 3.5-1.5V7\"/><ellipse cx=\"18\" cy=\"17\" rx=\"3.5\" ry=\"1.5\"/><path d=\"M14.5 17V9c0-.8 1.5-1.5 3.5-1.5s3.5.7 3.5 1.5v8\"/><path d=\"m10 10 4 4M11 14l-1 1V13z\" fill=\"currentColor\"/>",
+      "keywords": [
+        "migration",
+        "move"
+      ]
+    },
+    {
+      "name": "FbRollback",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<path d=\"M5 12a7 7 0 1 1 14 0 7 7 0 0 1-12.6 4.2\"/><path d=\"M5 8v4h4\"/>",
+      "keywords": [
+        "rollback",
+        "undo"
+      ]
+    },
+    {
+      "name": "FbCluster",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<ellipse cx=\"6\" cy=\"6\" rx=\"3\" ry=\"1.2\"/><path d=\"M3 6v3c0 .7 1.3 1.2 3 1.2s3-.5 3-1.2V6\"/><ellipse cx=\"18\" cy=\"6\" rx=\"3\" ry=\"1.2\"/><path d=\"M15 6v3c0 .7 1.3 1.2 3 1.2s3-.5 3-1.2V6\"/><ellipse cx=\"12\" cy=\"17\" rx=\"3\" ry=\"1.2\"/><path d=\"M9 17v3c0 .7 1.3 1.2 3 1.2s3-.5 3-1.2v-3\"/><path d=\"M7 11 11 16M17 11 13 16\"/>",
+      "keywords": [
+        "cluster",
+        "nodes"
+      ]
+    },
+    {
+      "name": "FbShard",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<ellipse cx=\"12\" cy=\"6\" rx=\"8\" ry=\"2.5\"/><path d=\"M4 6v12c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5V6\"/><path d=\"M9 6v14M15 6v14\"/>",
+      "keywords": [
+        "shard",
+        "partition"
+      ]
+    },
+    {
+      "name": "FbPartition",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"1.5\"/><path d=\"M9 5v14M15 5v14\"/><path d=\"M3 12h6M15 12h6\"/>",
+      "keywords": [
+        "partition",
+        "split"
+      ]
+    },
+    {
+      "name": "FbVacuum",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<ellipse cx=\"12\" cy=\"6\" rx=\"8\" ry=\"2.5\"/><path d=\"M4 6v12c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5V6\"/><path d=\"m9 13 3 3 6-6\"/>",
+      "keywords": [
+        "vacuum",
+        "cleanup"
+      ]
+    },
+    {
+      "name": "FbConnection",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<circle cx=\"6\" cy=\"12\" r=\"3\"/><circle cx=\"18\" cy=\"12\" r=\"3\"/><path d=\"M9 12h6\"/><circle cx=\"6\" cy=\"12\" r=\"1\" fill=\"currentColor\"/><circle cx=\"18\" cy=\"12\" r=\"1\" fill=\"currentColor\"/>",
+      "keywords": [
+        "connection",
+        "pool"
+      ]
+    },
+    {
+      "name": "FbLatency",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<path d=\"M3 18h18\"/><path d=\"m6 18 3-7 3 4 3-9 3 12\"/><circle cx=\"6\" cy=\"18\" r=\"1\" fill=\"currentColor\"/><circle cx=\"18\" cy=\"18\" r=\"1\" fill=\"currentColor\"/>",
+      "keywords": [
+        "latency",
+        "ping"
+      ]
+    },
+    {
+      "name": "FbLog",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"1.5\"/><path d=\"M7 8h2M11 8h6M7 12h2M11 12h7M7 16h2M11 16h5\"/>",
+      "keywords": [
+        "log",
+        "audit"
+      ]
+    },
+    {
+      "name": "FbMonitoring",
+      "set": "flowbase",
+      "helper": "fk",
+      "paths": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"1.5\"/><path d=\"m6 14 3-4 3 2 3-5 3 4\"/><circle cx=\"9\" cy=\"10\" r=\".8\" fill=\"currentColor\"/><circle cx=\"15\" cy=\"9\" r=\".8\" fill=\"currentColor\"/>",
+      "keywords": [
+        "monitor",
+        "metrics"
+      ]
+    },
+    {
+      "name": "KsTrendingUp",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<path d=\"m3 17 6-6 4 4 8-8\"/><path d=\"M14 7h7v7\"/>",
+      "keywords": [
+        "up",
+        "gain",
+        "rise"
+      ]
+    },
+    {
+      "name": "KsTrendingDown",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<path d=\"m3 7 6 6 4-4 8 8\"/><path d=\"M14 17h7v-7\"/>",
+      "keywords": [
+        "down",
+        "loss",
+        "fall"
+      ]
+    },
+    {
+      "name": "KsTrendingFlat",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<path d=\"M3 12h15\"/><path d=\"m16 9 3 3-3 3\"/>",
+      "keywords": [
+        "flat",
+        "neutral",
+        "sideways"
+      ]
+    },
+    {
+      "name": "KsCandle",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<path d=\"M6 4v3M6 17v3\"/><rect x=\"4.5\" y=\"7\" width=\"3\" height=\"10\" rx=\".5\"/><path d=\"M12 5v3M12 16v3\"/><rect x=\"10.5\" y=\"8\" width=\"3\" height=\"8\" rx=\".5\" fill=\"currentColor\" fill-opacity=\".3\"/><path d=\"M18 3v4M18 18v3\"/><rect x=\"16.5\" y=\"7\" width=\"3\" height=\"11\" rx=\".5\"/>",
+      "keywords": [
+        "candle",
+        "ohlc",
+        "stick"
+      ]
+    },
+    {
+      "name": "KsSparklineUp",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<path d=\"m3 16 4-3 3 2 4-5 4 1 3-3\"/><circle cx=\"21\" cy=\"8\" r=\"1\" fill=\"currentColor\"/>",
+      "keywords": [
+        "sparkline",
+        "up"
+      ]
+    },
+    {
+      "name": "KsSparklineDown",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<path d=\"m3 8 4 3 3-2 4 5 4-1 3 3\"/><circle cx=\"21\" cy=\"16\" r=\"1\" fill=\"currentColor\"/>",
+      "keywords": [
+        "sparkline",
+        "down"
+      ]
+    },
+    {
+      "name": "KsGain",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m8 13 3-4 3 3 3-4\"/><path d=\"M14 8h3v3\"/>",
+      "keywords": [
+        "gain",
+        "profit",
+        "win"
+      ]
+    },
+    {
+      "name": "KsLoss",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m8 11 3 4 3-3 3 4\"/><path d=\"M14 16h3v-3\"/>",
+      "keywords": [
+        "loss",
+        "drop"
+      ]
+    },
+    {
+      "name": "KsPerformance",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<path d=\"M3 20h18\"/><path d=\"M6 20v-7M10 20v-12M14 20v-5M18 20v-9\"/><path d=\"m3 6 5 4 4-3 5 5 4-2\"/>",
+      "keywords": [
+        "performance",
+        "stats"
+      ]
+    },
+    {
+      "name": "KsPortfolio",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<rect x=\"3\" y=\"6\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M9 6V4h6v2\"/><path d=\"M3 12h18\"/><circle cx=\"12\" cy=\"12\" r=\"1.5\"/>",
+      "keywords": [
+        "portfolio",
+        "briefcase"
+      ]
+    },
+    {
+      "name": "KsAllocation",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M12 4v8h8\" fill=\"currentColor\" fill-opacity=\".2\"/><path d=\"M12 4v8l-7 4\" />",
+      "keywords": [
+        "allocation",
+        "pie",
+        "split"
+      ]
+    },
+    {
+      "name": "KsRebalance",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<path d=\"M5 8h11\"/><path d=\"m13 5 3 3-3 3\"/><path d=\"M19 16H8\"/><path d=\"m11 13-3 3 3 3\"/>",
+      "keywords": [
+        "rebalance",
+        "swap"
+      ]
+    },
+    {
+      "name": "KsWatchlist",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<path d=\"M3 5h13l5 5v9H3z\"/><path d=\"M16 5v5h5\"/><circle cx=\"11\" cy=\"14\" r=\"2.5\"/><circle cx=\"11\" cy=\"14\" r=\".8\" fill=\"currentColor\"/>",
+      "keywords": [
+        "watchlist",
+        "watch"
+      ]
+    },
+    {
+      "name": "KsAlertPrice",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<path d=\"M6 16V11a6 6 0 0 1 12 0v5l1.5 2H4.5z\"/><path d=\"M10 19a2 2 0 0 0 4 0\"/><path d=\"M12 7v3l1.5 1.5\"/>",
+      "keywords": [
+        "alert",
+        "price",
+        "notify"
+      ]
+    },
+    {
+      "name": "KsAlertBell",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<path d=\"M6 16V11a6 6 0 0 1 12 0v5l1.5 2H4.5z\"/><path d=\"M10 19a2 2 0 0 0 4 0\"/><circle cx=\"18\" cy=\"6\" r=\"2.5\" fill=\"currentColor\"/>",
+      "keywords": [
+        "alert",
+        "notify",
+        "bell"
+      ]
+    },
+    {
+      "name": "KsAssetStock",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<rect x=\"3\" y=\"6\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"m6 16 3-3 3 1 4-5 3 2\"/><path d=\"M3 10h18\"/>",
+      "keywords": [
+        "stock",
+        "equity",
+        "share"
+      ]
+    },
+    {
+      "name": "KsAssetBond",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"1\"/><path d=\"M3 9h18\"/><circle cx=\"8\" cy=\"14\" r=\"2\"/><path d=\"M12 13h6M12 16h4\"/>",
+      "keywords": [
+        "bond",
+        "fixed-income"
+      ]
+    },
+    {
+      "name": "KsAssetCrypto",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M9 7h5a2.5 2.5 0 0 1 0 5H9zM9 12h6a2.5 2.5 0 0 1 0 5H9z\"/><path d=\"M11 5v2M11 17v2M14 5v2M14 17v2\"/>",
+      "keywords": [
+        "crypto",
+        "btc",
+        "bitcoin"
+      ]
+    },
+    {
+      "name": "KsAssetCash",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<rect x=\"3\" y=\"7\" width=\"18\" height=\"11\" rx=\"1.5\"/><circle cx=\"12\" cy=\"12.5\" r=\"2.5\"/><circle cx=\"6.5\" cy=\"12.5\" r=\".8\" fill=\"currentColor\"/><circle cx=\"17.5\" cy=\"12.5\" r=\".8\" fill=\"currentColor\"/>",
+      "keywords": [
+        "cash",
+        "money",
+        "fiat"
+      ]
+    },
+    {
+      "name": "KsAssetRealEstate",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<path d=\"M3 11 12 4l9 7\"/><path d=\"M5 10v10h14V10\"/><path d=\"M10 20v-5h4v5\"/><path d=\"M16 8V5h2v5\"/>",
+      "keywords": [
+        "real-estate",
+        "property",
+        "house"
+      ]
+    },
+    {
+      "name": "KsAssetCommodity",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<circle cx=\"8\" cy=\"11\" r=\"4\"/><circle cx=\"14\" cy=\"14\" r=\"4\"/><circle cx=\"11\" cy=\"17\" r=\"4\"/>",
+      "keywords": [
+        "commodity",
+        "gold",
+        "metal"
+      ]
+    },
+    {
+      "name": "KsTransactionBuy",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 8v8M8 12h8\"/>",
+      "keywords": [
+        "buy",
+        "purchase",
+        "add"
+      ]
+    },
+    {
+      "name": "KsTransactionSell",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 12h8\"/>",
+      "keywords": [
+        "sell",
+        "remove"
+      ]
+    },
+    {
+      "name": "KsDividend",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<circle cx=\"12\" cy=\"9\" r=\"4\"/><path d=\"M12 5v8M10 7h3a1 1 0 0 1 0 2h-2a1 1 0 0 0 0 2h3\"/><path d=\"m6 17 2 2 8-8\"/><path d=\"M14 19h6\"/>",
+      "keywords": [
+        "dividend",
+        "payout"
+      ]
+    },
+    {
+      "name": "KsDeposit",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<rect x=\"3\" y=\"11\" width=\"18\" height=\"9\" rx=\"1.5\"/><path d=\"M12 3v8\"/><path d=\"m9 8 3 3 3-3\"/>",
+      "keywords": [
+        "deposit",
+        "in"
+      ]
+    },
+    {
+      "name": "KsWithdrawal",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"9\" rx=\"1.5\"/><path d=\"M12 13v8\"/><path d=\"m9 18 3 3 3-3\"/>",
+      "keywords": [
+        "withdrawal",
+        "out"
+      ]
+    },
+    {
+      "name": "KsFee",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<path d=\"m4 6 14 14M18 6 4 20\"/><circle cx=\"12\" cy=\"13\" r=\"2\"/>",
+      "keywords": [
+        "fee",
+        "cost",
+        "charge"
+      ]
+    },
+    {
+      "name": "KsCurrencyExchange",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<circle cx=\"8\" cy=\"8\" r=\"4\"/><circle cx=\"16\" cy=\"16\" r=\"4\"/><path d=\"m12 8 4 4M8 12l4 4\" stroke-dasharray=\"2 2\"/>",
+      "keywords": [
+        "currency",
+        "exchange",
+        "fx"
+      ]
+    },
+    {
+      "name": "KsTaxLot",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<rect x=\"3\" y=\"6\" width=\"18\" height=\"14\" rx=\"1.5\"/><path d=\"M3 10h18\"/><path d=\"M7 14h2M7 17h2M11 14h2M11 17h2M15 14h2M15 17h2\"/>",
+      "keywords": [
+        "tax",
+        "lot",
+        "ledger"
+      ]
+    },
+    {
+      "name": "KsTicker",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<path d=\"m4 9 5 6 4-4 7 5\"/><path d=\"M16 16h4M16 18h3\"/><path d=\"M3 19h12\" stroke-dasharray=\"1 2\"/>",
+      "keywords": [
+        "ticker",
+        "symbol",
+        "stream"
+      ]
+    },
+    {
+      "name": "KsMarketCap",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 3a9 9 0 0 1 9 9h-9z\" fill=\"currentColor\" fill-opacity=\".25\"/><path d=\"M12 12 5.5 17\"/>",
+      "keywords": [
+        "market",
+        "cap",
+        "size"
+      ]
+    },
+    {
+      "name": "KsPeRatio",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<path d=\"M5 18 19 6\"/><circle cx=\"7\" cy=\"7\" r=\"2.5\"/><circle cx=\"17\" cy=\"17\" r=\"2.5\"/>",
+      "keywords": [
+        "pe",
+        "ratio",
+        "multiple"
+      ]
+    },
+    {
+      "name": "KsBeta",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<path d=\"M7 21V5a3 3 0 0 1 3-3 3 3 0 0 1 0 6h-1c3 0 4 2 4 4s-1 4-4 4H7\"/>",
+      "keywords": [
+        "beta",
+        "volatility"
+      ]
+    },
+    {
+      "name": "KsSharpe",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<path d=\"M3 18h4l3-12 4 18 3-12h4\"/>",
+      "keywords": [
+        "sharpe",
+        "ratio"
+      ]
+    },
+    {
+      "name": "KsDrawdown",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<path d=\"M3 5v14h18\"/><path d=\"m6 9 4 1 3 5 4-2 4 4\"/><path d=\"m13 14-1 5\"/><path d=\"M11 19h2\"/>",
+      "keywords": [
+        "drawdown",
+        "max-loss"
+      ]
+    },
+    {
+      "name": "KsYield",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<path d=\"M12 21V11\"/><path d=\"M7 11h10l-2-3H9z\"/><path d=\"M5 4h14\"/><circle cx=\"12\" cy=\"7.5\" r=\"1\"/>",
+      "keywords": [
+        "yield",
+        "interest"
+      ]
+    },
+    {
+      "name": "KsEarnings",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M3 9h18\"/><path d=\"M7 13h2v3H7zM11 14h2v2h-2zM15 12h2v4h-2z\"/>",
+      "keywords": [
+        "earnings",
+        "report"
+      ]
+    },
+    {
+      "name": "KsNews",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"1.5\"/><path d=\"M7 9h10M7 12h6M7 15h8\"/><rect x=\"14\" y=\"11\" width=\"4\" height=\"5\" rx=\".5\"/>",
+      "keywords": [
+        "news",
+        "feed"
+      ]
+    },
+    {
+      "name": "KsBroker",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<rect x=\"3\" y=\"6\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M3 10h18\"/><circle cx=\"9\" cy=\"14\" r=\"1\"/><path d=\"M12 14h6M12 17h4\"/><path d=\"M9 6V4h6v2\"/>",
+      "keywords": [
+        "broker",
+        "account"
+      ]
+    },
+    {
+      "name": "KsSector",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 3v9l8-5\"/><path d=\"M12 12 4 17\"/><path d=\"M12 12v9\"/>",
+      "keywords": [
+        "sector",
+        "category"
+      ]
+    },
+    {
+      "name": "KsDividendCalendar",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"15\" rx=\"1.5\"/><path d=\"M3 10h18\"/><path d=\"M9 3v4M15 3v4\"/><path d=\"M9 14h2M13 14h2M9 17h2M13 17h2\"/><circle cx=\"18\" cy=\"14\" r=\"1.2\" fill=\"currentColor\"/>",
+      "keywords": [
+        "dividend",
+        "calendar",
+        "payout"
+      ]
+    },
+    {
+      "name": "KsCompound",
+      "set": "keystone",
+      "helper": "kk",
+      "paths": "<path d=\"M3 21 7 9l4 7 4-9 6 14\"/><circle cx=\"7\" cy=\"9\" r=\"1.2\"/><circle cx=\"11\" cy=\"16\" r=\"1.2\"/><circle cx=\"15\" cy=\"7\" r=\"1.2\"/>",
+      "keywords": [
+        "compound",
+        "growth"
+      ]
+    },
+    {
+      "name": "PlotNote",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M5 4h11l3 3v13H5z\"/><path d=\"M16 4v3h3\"/><path d=\"M8 11h8M8 14h8M8 17h5\"/>",
+      "keywords": [
+        "note",
+        "page",
+        "doc"
+      ]
+    },
+    {
+      "name": "PlotNotebook",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M5 4h13a1 1 0 0 1 1 1v15H5z\"/><path d=\"M5 4v16\"/><path d=\"M3 8h2M3 12h2M3 16h2\"/>",
+      "keywords": [
+        "notebook",
+        "binder"
+      ]
+    },
+    {
+      "name": "PlotPageNew",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M5 4h8l5 5v11H5z\"/><path d=\"M13 4v5h5\"/><path d=\"M9 14h6M12 11v6\"/>",
+      "keywords": [
+        "new",
+        "create",
+        "page"
+      ]
+    },
+    {
+      "name": "PlotDailyNote",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<rect x=\"4\" y=\"5\" width=\"16\" height=\"15\" rx=\"1.5\"/><path d=\"M4 10h16\"/><path d=\"M9 3v4M15 3v4\"/><circle cx=\"12\" cy=\"15\" r=\"2.5\"/>",
+      "keywords": [
+        "daily",
+        "today",
+        "journal"
+      ]
+    },
+    {
+      "name": "PlotPageHistory",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M5 4h11l3 3v13H5z\"/><path d=\"M16 4v3h3\"/><circle cx=\"12\" cy=\"14\" r=\"3\"/><path d=\"M12 12.5V14l1 1\"/>",
+      "keywords": [
+        "version",
+        "history",
+        "revision"
+      ]
+    },
+    {
+      "name": "PlotDraft",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M5 4h11l3 3v13H5z\" stroke-dasharray=\"2 2\"/><path d=\"M9 12h6M9 15h4\"/>",
+      "keywords": [
+        "draft",
+        "wip"
+      ]
+    },
+    {
+      "name": "PlotPublish",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M5 4h11l3 3v13H5z\"/><path d=\"M16 4v3h3\"/><path d=\"m9 14 3-3 3 3M12 11v6\"/>",
+      "keywords": [
+        "publish",
+        "share",
+        "upload"
+      ]
+    },
+    {
+      "name": "PlotSharePage",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M5 4h11l3 3v8\"/><path d=\"M5 4v16h8\"/><circle cx=\"17.5\" cy=\"18\" r=\"2\"/><circle cx=\"13\" cy=\"14\" r=\"1.5\"/><circle cx=\"20\" cy=\"14\" r=\"1.5\"/><path d=\"m14.4 14.5 1.7 2.5M18.7 16.7l1-1.5\"/>",
+      "keywords": [
+        "share",
+        "collaborate"
+      ]
+    },
+    {
+      "name": "PlotArchive",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"4\" rx=\"1\"/><path d=\"M5 9v11h14V9\"/><path d=\"M10 13h4\"/>",
+      "keywords": [
+        "archive",
+        "store"
+      ]
+    },
+    {
+      "name": "PlotPin",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M14 4 20 10l-3 1-3 5-2-2-4 4 4-4-2-2 5-3z\"/>",
+      "keywords": [
+        "pin",
+        "fix"
+      ]
+    },
+    {
+      "name": "PlotFavorite",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"m12 4 2.4 5 5.6.8-4 4 1 5.6-5-2.6-5 2.6 1-5.6-4-4 5.6-.8z\"/>",
+      "keywords": [
+        "favorite",
+        "star"
+      ]
+    },
+    {
+      "name": "PlotHeading1",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M4 6v12M12 6v12M4 12h8\"/><path d=\"M16 9h2v9M16 18h4\"/>",
+      "keywords": [
+        "h1",
+        "heading",
+        "title"
+      ]
+    },
+    {
+      "name": "PlotHeading2",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M4 6v12M12 6v12M4 12h8\"/><path d=\"M16 9.5a1.5 1.5 0 0 1 3 0c0 1-3 2.5-3 4.5h3M16 18h3\"/>",
+      "keywords": [
+        "h2",
+        "heading"
+      ]
+    },
+    {
+      "name": "PlotHeading3",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M4 6v12M12 6v12M4 12h8\"/><path d=\"M16 9.5a1.5 1.5 0 0 1 3 0c0 1-1 1.5-2 1.5 1 0 2 .5 2 1.5a1.5 1.5 0 0 1-3 1.5\"/>",
+      "keywords": [
+        "h3",
+        "heading"
+      ]
+    },
+    {
+      "name": "PlotParagraph",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M16 4v16M11 4v16\"/><path d=\"M16 4h-4.5a3.5 3.5 0 0 0 0 7H16\"/>",
+      "keywords": [
+        "paragraph",
+        "text"
+      ]
+    },
+    {
+      "name": "PlotBlockquote",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M7 8h2.5a1.5 1.5 0 0 1 0 3H8c0 2 1 3 2 3M14 8h2.5a1.5 1.5 0 0 1 0 3H15c0 2 1 3 2 3\"/><path d=\"M3 5v14\"/>",
+      "keywords": [
+        "quote",
+        "blockquote"
+      ]
+    },
+    {
+      "name": "PlotCodeInline",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"m8 9-3 3 3 3M16 9l3 3-3 3M14 7l-4 10\"/>",
+      "keywords": [
+        "code",
+        "inline",
+        "snippet"
+      ]
+    },
+    {
+      "name": "PlotCodeBlock",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"m9 10-2 2 2 2M15 10l2 2-2 2M13 9l-2 6\"/>",
+      "keywords": [
+        "code",
+        "block"
+      ]
+    },
+    {
+      "name": "PlotCallout",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M3 5v14\" stroke-width=\"3\"/><circle cx=\"9\" cy=\"12\" r=\"1\"/><path d=\"M12 12h6M12 15h4\"/>",
+      "keywords": [
+        "callout",
+        "info"
+      ]
+    },
+    {
+      "name": "PlotDivider",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M3 12h2M9 12h6M19 12h2\"/>",
+      "keywords": [
+        "divider",
+        "separator",
+        "rule"
+      ]
+    },
+    {
+      "name": "PlotListBullet",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<circle cx=\"5\" cy=\"7\" r=\"1\"/><circle cx=\"5\" cy=\"12\" r=\"1\"/><circle cx=\"5\" cy=\"17\" r=\"1\"/><path d=\"M9 7h11M9 12h11M9 17h11\"/>",
+      "keywords": [
+        "list",
+        "bullet",
+        "ul"
+      ]
+    },
+    {
+      "name": "PlotListOrdered",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M4 5h1v3M4 8h2M5 13h-1l1-2h-1M4 13h2M4 16h2v1l-1 1 1 1v1H4\"/><path d=\"M9 7h11M9 13h11M9 18h11\"/>",
+      "keywords": [
+        "list",
+        "ordered",
+        "ol",
+        "numbered"
+      ]
+    },
+    {
+      "name": "PlotListTodo",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<rect x=\"3\" y=\"5\" width=\"4\" height=\"4\" rx=\".5\"/><path d=\"m4 7 1 1 1.5-2\"/><rect x=\"3\" y=\"11\" width=\"4\" height=\"4\" rx=\".5\"/><rect x=\"3\" y=\"17\" width=\"4\" height=\"4\" rx=\".5\"/><path d=\"M10 7h11M10 13h11M10 19h11\"/>",
+      "keywords": [
+        "todo",
+        "task",
+        "checklist"
+      ]
+    },
+    {
+      "name": "PlotIndent",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M4 6h16M10 12h10M10 18h10\"/><path d=\"m4 10 3 2-3 2\"/>",
+      "keywords": [
+        "indent"
+      ]
+    },
+    {
+      "name": "PlotImageBlock",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><circle cx=\"9\" cy=\"11\" r=\"1.5\"/><path d=\"m4 18 5-5 4 4 3-2 4 3\"/>",
+      "keywords": [
+        "image",
+        "photo",
+        "embed"
+      ]
+    },
+    {
+      "name": "PlotTable",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"1.5\"/><path d=\"M3 10h18M3 15h18M9 5v14M15 5v14\"/>",
+      "keywords": [
+        "table",
+        "grid"
+      ]
+    },
+    {
+      "name": "PlotEmbed",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"1.5\"/><path d=\"m9 10-2 2 2 2M15 10l2 2-2 2\"/>",
+      "keywords": [
+        "embed",
+        "iframe"
+      ]
+    },
+    {
+      "name": "PlotLinkInternal",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M10 14a3.5 3.5 0 0 0 5 0l3-3a3.5 3.5 0 0 0-5-5l-1 1\"/><path d=\"M14 10a3.5 3.5 0 0 0-5 0l-3 3a3.5 3.5 0 0 0 5 5l1-1\"/><circle cx=\"12\" cy=\"12\" r=\"1\"/>",
+      "keywords": [
+        "backlink",
+        "internal",
+        "ref"
+      ]
+    },
+    {
+      "name": "PlotToc",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M4 6h7M4 10h11M4 14h8M4 18h12\"/><path d=\"M19 6h2M19 10h2M19 14h2M19 18h2\"/>",
+      "keywords": [
+        "toc",
+        "outline",
+        "contents"
+      ]
+    },
+    {
+      "name": "PlotOutline",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M4 6h16\"/><path d=\"M8 11h12\"/><path d=\"M12 16h8\"/><path d=\"M16 21h4\"/>",
+      "keywords": [
+        "outline",
+        "tree"
+      ]
+    },
+    {
+      "name": "PlotBreadcrumb",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<circle cx=\"4\" cy=\"12\" r=\"1.5\"/><path d=\"m7 12 2 0M11 9l3 3-3 3M16 12h2M21 12h-1\"/>",
+      "keywords": [
+        "breadcrumb",
+        "path"
+      ]
+    },
+    {
+      "name": "PlotBacklink",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M14 7v10\"/><path d=\"M9 12h11\"/><path d=\"m13 8 1 1-1 1M13 14l1 1-1 1\"/><path d=\"M4 12h5\"/>",
+      "keywords": [
+        "backlink",
+        "reference"
+      ]
+    },
+    {
+      "name": "PlotGraphView",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<circle cx=\"6\" cy=\"6\" r=\"2\"/><circle cx=\"18\" cy=\"6\" r=\"2\"/><circle cx=\"12\" cy=\"14\" r=\"2.5\"/><circle cx=\"5\" cy=\"18\" r=\"1.5\"/><circle cx=\"19\" cy=\"18\" r=\"1.5\"/><path d=\"M7 7.5 11 13M17 7.5 13 13M11 16l-5 1.5M13 16l5 1.5\"/>",
+      "keywords": [
+        "graph",
+        "network",
+        "links"
+      ]
+    },
+    {
+      "name": "PlotTagPage",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M3 12V5h7l11 11-7 7z\"/><circle cx=\"8\" cy=\"9\" r=\"1.2\"/>",
+      "keywords": [
+        "tag",
+        "label"
+      ]
+    },
+    {
+      "name": "PlotSidebarToggle",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"1.5\"/><path d=\"M9 5v14\"/><path d=\"m13 10 2 2-2 2\"/>",
+      "keywords": [
+        "sidebar",
+        "toggle",
+        "panel"
+      ]
+    },
+    {
+      "name": "PlotPanelRight",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"1.5\"/><path d=\"M15 5v14\"/>",
+      "keywords": [
+        "panel",
+        "right",
+        "side"
+      ]
+    },
+    {
+      "name": "PlotFocusMode",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M4 8V5h3M4 16v3h3M20 8V5h-3M20 16v3h-3\"/><path d=\"M9 11h6M9 14h4\"/>",
+      "keywords": [
+        "focus",
+        "zen",
+        "fullscreen"
+      ]
+    },
+    {
+      "name": "PlotWordCount",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M3 8h3l1 6 1-6h3l1 6 1-6h3\"/><path d=\"M16 16h5\"/><circle cx=\"18.5\" cy=\"13\" r=\"2.5\"/>",
+      "keywords": [
+        "word",
+        "count",
+        "stats"
+      ]
+    },
+    {
+      "name": "PlotLastEdited",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M12 8v4l2 2\"/><path d=\"m16 4 3 3-1 1-3-3z\"/>",
+      "keywords": [
+        "edited",
+        "modified",
+        "updated"
+      ]
+    },
+    {
+      "name": "PlotPinIt",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M12 3v6\"/><path d=\"M8 9h8l-1 6h-6z\"/><path d=\"M12 15v6\"/>",
+      "keywords": [
+        "pin",
+        "stick"
+      ]
+    },
+    {
+      "name": "PlotTrash",
+      "set": "plot",
+      "helper": "pk",
+      "paths": "<path d=\"M4 7h16M9 7V5h6v2\"/><path d=\"M6 7v13h12V7\"/><path d=\"M10 11v6M14 11v6\"/>",
+      "keywords": [
+        "trash",
+        "delete"
+      ]
+    }
+  ]
+}

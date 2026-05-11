@@ -1,0 +1,153 @@
+/* =========================================================================
+   REFERENCE R — signature atoms
+   Reusable across data-app domains (Reticle, Stria, future analytics, etc.)
+   =========================================================================
+   Depends on: foundation/tokens.css
+   
+   Contains 5 atoms:
+   - .r-status-pill    — domain-agnostic status indicator
+   - .r-strategy-badge — color-coded category chip with mono icon
+   - .r-return-pill    — percentage + sub-amount with semantic color
+   - .r-gauge          — ScenarioGauge (Bear/Base/Bull range visualization)
+   - .r-progress       — fills/progress bar
+   ========================================================================= */
+
+/* ─── StatusPill — compact status indicator ─── */
+.r-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 7px;
+  border-radius: 5px;
+  font-size: 11.5px;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  /* color and background should be set via inline style or modifier class
+     based on the specific status, e.g.:
+     style="background: color-mix(in srgb, var(--status-active) 12%, transparent);
+            color: var(--status-active);"
+  */
+}
+
+/* ─── StrategyBadge — category chip with mono icon ─── */
+.r-strategy-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.4;
+  white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  /* color and background via inline style:
+     style="background: color-mix(in srgb, var(--strat-momentum) 14%, transparent);
+            color: var(--strat-momentum);"
+  */
+}
+.r-strategy-badge__icon {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1;
+}
+
+/* ─── ReturnPill — % return + sub-amount with semantic color ─── */
+.r-return-pill {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 12.5px;
+  font-weight: 500;
+}
+.r-return-pill[data-tone="pos"]  { color: var(--success); }
+.r-return-pill[data-tone="neg"]  { color: var(--destructive); }
+.r-return-pill[data-tone="flat"] { color: var(--muted-fg); }
+.r-return-pill__sub {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 10.5px;
+  color: var(--muted-fg);
+}
+
+/* ─── ScenarioGauge — Bear/Base/Bull range visualization ─── */
+.r-gauge {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 136px; /* override via inline style if needed (e.g., 100% in detail panel) */
+}
+.r-gauge__track {
+  position: relative;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--muted);
+  overflow: visible;
+}
+.r-gauge__fill {
+  position: absolute;
+  inset: 0;
+  border-radius: 3px;
+  background: linear-gradient(90deg,
+    color-mix(in srgb, var(--destructive) 40%, transparent) 0%,
+    color-mix(in srgb, var(--priority-medium) 40%, transparent) 50%,
+    color-mix(in srgb, var(--success) 40%, transparent) 100%
+  );
+}
+.r-gauge__base {
+  position: absolute;
+  top: -2px;
+  bottom: -2px;
+  width: 1.5px;
+  background: var(--muted-fg);
+  opacity: 0.5;
+  /* horizontal position set inline:
+     style="left: 47.1%"
+  */
+}
+.r-gauge__cur {
+  position: absolute;
+  top: -2px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--fg);
+  box-shadow: 0 0 0 2px var(--bg);
+  /* horizontal position set inline (offset by half width):
+     style="left: calc(53.3% - 5px)"
+  */
+}
+.r-gauge__legend {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 10px;
+  color: var(--muted-fg);
+}
+.r-gauge__legend > b {
+  color: var(--fg);
+  font-weight: 500;
+}
+
+/* ─── ProgressBar — fills/completion indicator ─── */
+.r-progress {
+  width: 60px; /* override inline if needed */
+  height: 4px;
+  border-radius: 2px;
+  background: var(--muted);
+  overflow: hidden;
+}
+.r-progress__fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 2px;
+  /* width set inline: style="width: 60%" */
+}
+
+/* ─── Density modifiers (optional) ─── */
+.r-gauge--lg     { width: 100%; }
+.r-progress--lg  { width: 100%; height: 6px; }
+.r-progress--xl  { width: 100%; height: 8px; }
